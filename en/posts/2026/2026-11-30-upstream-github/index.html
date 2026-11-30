@@ -1,0 +1,394 @@
+<!DOCTYPE html><html lang="ja"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="CNCF upstream activity from github"><title>Upstream Github - 2026-11-30 | Upstream Lens</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"><style>.post[data-astro-cid-z5xrqrku]{max-width:100%}.post-header[data-astro-cid-z5xrqrku]{margin-bottom:3rem;padding-bottom:2rem;border-bottom:2px solid var(--border-color)}.post-header[data-astro-cid-z5xrqrku] h1[data-astro-cid-z5xrqrku]{margin:0 0 1rem}.post-meta[data-astro-cid-z5xrqrku]{display:flex;gap:1rem;align-items:center;font-size:.875rem;color:var(--text-secondary);margin-bottom:1rem}.category[data-astro-cid-z5xrqrku]{background-color:var(--code-bg);padding:.25rem .75rem;border-radius:3px;font-weight:600;color:var(--text-color)}.tags[data-astro-cid-z5xrqrku]{display:flex;flex-wrap:wrap;gap:.5rem}.tag[data-astro-cid-z5xrqrku]{background-color:var(--border-color);color:var(--text-color);padding:.25rem .75rem;border-radius:3px;font-size:.875rem}.post-content[data-astro-cid-z5xrqrku]{margin:3rem 0;line-height:1.8}.post-content[data-astro-cid-z5xrqrku] h2{margin-top:3rem}.post-content[data-astro-cid-z5xrqrku] h3{margin-top:2rem}.post-content[data-astro-cid-z5xrqrku] img{max-width:100%;height:auto;border-radius:4px;margin:2rem 0}.post-content[data-astro-cid-z5xrqrku] blockquote{border-left:4px solid var(--accent-color);padding-left:1.5rem;margin:2rem 0;color:var(--text-secondary);font-style:italic}.post-footer[data-astro-cid-z5xrqrku]{margin-top:4rem;padding-top:2rem;border-top:1px solid var(--border-color)}.post-nav[data-astro-cid-z5xrqrku]{text-align:center}.back-link[data-astro-cid-z5xrqrku]{color:var(--link-color);text-decoration:none;font-weight:600}.back-link[data-astro-cid-z5xrqrku]:hover{color:var(--link-hover);text-decoration:underline}@media(max-width:768px){.post-header[data-astro-cid-z5xrqrku]{margin-bottom:2rem;padding-bottom:1.5rem}.post-header[data-astro-cid-z5xrqrku] h1[data-astro-cid-z5xrqrku]{font-size:1.75rem;line-height:1.3}.post-meta[data-astro-cid-z5xrqrku]{flex-direction:column;align-items:flex-start;gap:.5rem}.post-content[data-astro-cid-z5xrqrku]{margin:2rem 0}.post-content[data-astro-cid-z5xrqrku] h2{margin-top:2rem}.post-content[data-astro-cid-z5xrqrku] h3{margin-top:1.5rem}.post-content[data-astro-cid-z5xrqrku] blockquote{padding-left:1rem;margin:1.5rem 0;font-size:.95rem}.post-content[data-astro-cid-z5xrqrku] pre{margin:1.5rem -1.25rem;border-radius:0;font-size:.875rem}.post-footer[data-astro-cid-z5xrqrku]{margin-top:3rem}.tags[data-astro-cid-z5xrqrku]{gap:.375rem}.tag[data-astro-cid-z5xrqrku]{font-size:.8125rem;padding:.2rem .625rem}}@media(max-width:480px){.post-header[data-astro-cid-z5xrqrku] h1[data-astro-cid-z5xrqrku]{font-size:1.5rem}.post-content[data-astro-cid-z5xrqrku] pre{font-size:.8125rem}}
+</style>
+<link rel="stylesheet" href="/_astro/about.Mt-9HUYb.css"></head> <body> <div class="container"> <header data-astro-cid-3ef6ksr2> <div class="header-top" data-astro-cid-3ef6ksr2> <div class="header-content" data-astro-cid-3ef6ksr2> <div class="site-title" data-astro-cid-3ef6ksr2> <a href="/en/" data-astro-cid-3ef6ksr2>Upstream Lens</a> </div> <p class="tagline" data-astro-cid-3ef6ksr2>Seeing decisions before code is written</p> </div> <div class="language-switcher" data-astro-cid-a2mxz4y6> <a href="/posts/2026/2026-11-30-upstream-github/" class="lang-link" data-astro-cid-a2mxz4y6> 日本語 </a><a href="/en/posts/2026/2026-11-30-upstream-github/" class="lang-link active" aria-current="page" data-astro-cid-a2mxz4y6> English </a> </div>  </div> <nav data-astro-cid-pux6a34n> <button class="mobile-menu-toggle" aria-label="メニュー" id="mobile-menu-toggle" data-astro-cid-pux6a34n> <span class="hamburger" data-astro-cid-pux6a34n></span> </button> <ul id="nav-menu" data-astro-cid-pux6a34n> <li data-astro-cid-pux6a34n> <a href="/en/" class="nav-link" data-astro-cid-pux6a34n> Home </a> </li><li data-astro-cid-pux6a34n> <a href="/en/philosophy" class="nav-link" data-astro-cid-pux6a34n> Philosophy </a> </li><li data-astro-cid-pux6a34n> <a href="/en/posts" class="nav-link active" aria-current="page" data-astro-cid-pux6a34n> Posts </a> </li><li data-astro-cid-pux6a34n> <a href="/en/stories" class="nav-link" data-astro-cid-pux6a34n> Stories </a> </li><li data-astro-cid-pux6a34n> <a href="/en/about" class="nav-link" data-astro-cid-pux6a34n> About </a> </li> </ul> </nav> <script type="module">const e=document.getElementById("mobile-menu-toggle"),n=document.getElementById("nav-menu");e&&n&&(e.addEventListener("click",()=>{const t=n.classList.toggle("open");e.classList.toggle("open"),e.setAttribute("aria-expanded",t.toString())}),n.querySelectorAll("a").forEach(t=>{t.addEventListener("click",()=>{n.classList.remove("open"),e.classList.remove("open"),e.setAttribute("aria-expanded","false")})}),document.addEventListener("click",t=>{!e.contains(t.target)&&!n.contains(t.target)&&(n.classList.remove("open"),e.classList.remove("open"),e.setAttribute("aria-expanded","false"))}));</script>  </header>  <main>  <article class="post" data-astro-cid-z5xrqrku> <header class="post-header" data-astro-cid-z5xrqrku> <h1 data-astro-cid-z5xrqrku>Upstream Github - 2026-11-30</h1> <div class="post-meta" data-astro-cid-z5xrqrku> <time datetime="2026-11-30T00:00:00.000Z" data-astro-cid-z5xrqrku> November 30, 2026 </time> <span class="category" data-astro-cid-z5xrqrku>Notes</span> </div> <div class="tags" data-astro-cid-z5xrqrku> <span class="tag" data-astro-cid-z5xrqrku>upstream</span><span class="tag" data-astro-cid-z5xrqrku>CNCF</span><span class="tag" data-astro-cid-z5xrqrku>kubernetes</span><span class="tag" data-astro-cid-z5xrqrku>issue</span><span class="tag" data-astro-cid-z5xrqrku>kind/bug</span><span class="tag" data-astro-cid-z5xrqrku>sig/scheduling</span><span class="tag" data-astro-cid-z5xrqrku>sig/apps</span><span class="tag" data-astro-cid-z5xrqrku>needs-triage</span><span class="tag" data-astro-cid-z5xrqrku>wg/workload-aware-scheduling</span><span class="tag" data-astro-cid-z5xrqrku>kind/feature</span><span class="tag" data-astro-cid-z5xrqrku>wg/device-management</span><span class="tag" data-astro-cid-z5xrqrku>sig/network</span><span class="tag" data-astro-cid-z5xrqrku>pr</span><span class="tag" data-astro-cid-z5xrqrku>area/apiserver</span><span class="tag" data-astro-cid-z5xrqrku>sig/api-machinery</span><span class="tag" data-astro-cid-z5xrqrku>release-note</span><span class="tag" data-astro-cid-z5xrqrku>size/L</span><span class="tag" data-astro-cid-z5xrqrku>cncf-cla: yes</span><span class="tag" data-astro-cid-z5xrqrku>sig/instrumentation</span><span class="tag" data-astro-cid-z5xrqrku>needs-priority</span><span class="tag" data-astro-cid-z5xrqrku>kind/cleanup</span><span class="tag" data-astro-cid-z5xrqrku>size/M</span><span class="tag" data-astro-cid-z5xrqrku>release-note-none</span><span class="tag" data-astro-cid-z5xrqrku>needs-ok-to-test</span><span class="tag" data-astro-cid-z5xrqrku>sig/auth</span><span class="tag" data-astro-cid-z5xrqrku>do-not-merge/release-note-label-needed</span><span class="tag" data-astro-cid-z5xrqrku>do-not-merge/work-in-progress</span><span class="tag" data-astro-cid-z5xrqrku>sig/architecture</span><span class="tag" data-astro-cid-z5xrqrku>area/test</span><span class="tag" data-astro-cid-z5xrqrku>area/kubelet</span><span class="tag" data-astro-cid-z5xrqrku>area/kubectl</span><span class="tag" data-astro-cid-z5xrqrku>sig/node</span><span class="tag" data-astro-cid-z5xrqrku>sig/cluster-lifecycle</span><span class="tag" data-astro-cid-z5xrqrku>size/XXL</span><span class="tag" data-astro-cid-z5xrqrku>sig/cli</span><span class="tag" data-astro-cid-z5xrqrku>area/kubeadm</span><span class="tag" data-astro-cid-z5xrqrku>sig/testing</span><span class="tag" data-astro-cid-z5xrqrku>sig/release</span><span class="tag" data-astro-cid-z5xrqrku>sig/etcd</span><span class="tag" data-astro-cid-z5xrqrku>release-note-action-required</span><span class="tag" data-astro-cid-z5xrqrku>kubectl</span><span class="tag" data-astro-cid-z5xrqrku>sig/docs</span><span class="tag" data-astro-cid-z5xrqrku>language/pt</span><span class="tag" data-astro-cid-z5xrqrku>area/localization</span><span class="tag" data-astro-cid-z5xrqrku>website</span><span class="tag" data-astro-cid-z5xrqrku>language/en</span><span class="tag" data-astro-cid-z5xrqrku>area/blog</span><span class="tag" data-astro-cid-z5xrqrku>size/XS</span><span class="tag" data-astro-cid-z5xrqrku>lgtm</span><span class="tag" data-astro-cid-z5xrqrku>size/S</span><span class="tag" data-astro-cid-z5xrqrku>needs-kind</span><span class="tag" data-astro-cid-z5xrqrku>ok-to-test</span><span class="tag" data-astro-cid-z5xrqrku>area/release-eng</span><span class="tag" data-astro-cid-z5xrqrku>area/dependency</span><span class="tag" data-astro-cid-z5xrqrku>release</span><span class="tag" data-astro-cid-z5xrqrku>approved</span><span class="tag" data-astro-cid-z5xrqrku>kube-state-metrics</span><span class="tag" data-astro-cid-z5xrqrku>area/vertical-pod-autoscaler</span><span class="tag" data-astro-cid-z5xrqrku>triage/accepted</span><span class="tag" data-astro-cid-z5xrqrku>kind/dependency</span><span class="tag" data-astro-cid-z5xrqrku>autoscaler</span><span class="tag" data-astro-cid-z5xrqrku>size/XL</span> </div> </header> <div class="post-content" data-astro-cid-z5xrqrku> <h2 id="overview">Overview</h2>
+<p>This is an automated collection of upstream activity from github.</p>
+<h2 id="updates">Updates</h2>
+<h3 id="kuberneteskubernetes144537-scheduler-ungated-pod-in-a-basic-podgroup-stays-schedulinggated-while-a-sibling-is-still-gated">kubernetes/kubernetes#144537: scheduler: ungated Pod in a Basic PodGroup stays SchedulingGated while a sibling is still gated</h3>
+<h3 id="what-happened">What happened?</h3>
+<p>With <code>WorkloadWithJob</code> enabled, a Job that does not set <code>spec.scheduling</code> gets a controller-managed <code>Basic</code> PodGroup. When the scheduling gate is removed from only some of the Job’s Pods, those Pods are not scheduled while another Pod of the group still has a gate.</p>
+<p>The ungated P…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/issues/144537">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-11-29</li>
+<li>Comments: 3</li>
+<li>State: open</li>
+</ul>
+<h3 id="kuberneteskubernetes144534-dra-share-a-resourceclaim-across-the-podgroups-of-a-compositepodgroup">kubernetes/kubernetes#144534: DRA: share a ResourceClaim across the PodGroups of a CompositePodGroup</h3>
+<h3 id="what-would-you-like-to-be-added">What would you like to be added?</h3>
+<p>A way to declare a ResourceClaim, or a ResourceClaimTemplate, once on a CompositePodGroup, so that a single claim is allocated once and shared by the pods of all its descendant PodGroups.</p>
+<p>Today <code>resourceClaims</code> exists only on <code>PodGroupTemplate</code> and `PodGroupSpe…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/issues/144534">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-11-29</li>
+<li>Comments: 2</li>
+<li>State: open</li>
+</ul>
+<h3 id="kuberneteskubernetes144530-servicecidr-with-an-ipv4-31-or-32-or-ipv6-128-becomes-ready-but-can-never-allocate-an-ip-including-explicitly-requested-clusterips">kubernetes/kubernetes#144530: <code>ServiceCIDR</code> with an IPv4 /31 or /32 (or IPv6 /128) becomes Ready but can never allocate an IP, including explicitly requested <code>ClusterIP</code>s</h3>
+<h3 id="what-happened-1">What happened?</h3>
+<p>The Service IP allocator never allocates the network address of a <code>ServiceCIDR</code>, or, for IPv4, the broadcast address. This also applies when the IP is requested explicitly with <code>spec.clusterIP</code>. For IPv4 <code>/31</code> and <code>/32</code> prefixes that leaves no usable address at all. Such `Service…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/issues/144530">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-11-29</li>
+<li>Comments: 2</li>
+<li>State: open</li>
+</ul>
+<h3 id="kuberneteskubernetes144536-apf-record-executefalse-for-requests-canceled-while-queued">kubernetes/kubernetes#144536: apf: record execute=false for requests canceled while queued</h3>
+<h4 id="what-type-of-pr-is-this">What type of PR is this?</h4>
+<p>/kind bug
+/sig instrumentation</p>
+<h4 id="what-this-pr-does--why-we-need-it">What this PR does / why we need it:</h4>
+<p>When the context of a queued request ends before the request is dispatched, for example because it times out, the request never runs. <code>Handle</code> still records its wait time in `apiserver_flowcontro…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/144536">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-11-29</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes144535-add-tests-for-api-server-response-size-metrics">kubernetes/kubernetes#144535: Add tests for API server response size metrics</h3>
+<h4 id="what-type-of-pr-is-this-1">What type of PR is this?</h4>
+<p>/kind cleanup</p>
+<h4 id="what-this-pr-does--why-we-need-it-1">What this PR does / why we need it:</h4>
+<p>Adds a test for <code>apiserver_response_sizes</code> through <code>InstrumentHandlerFunc</code>. Two GET requests write 500 and 1,500 bytes across multiple writes, and a LIST request writes 2,100 bytes. The test checks the metric lab…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/144535">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-11-29</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes144533-testapiserver-verify-authentication-config-reload-timestamps">kubernetes/kubernetes#144533: test(apiserver): verify authentication config reload timestamps</h3>
+<h4 id="what-type-of-pr-is-this-2">What type of PR is this?</h4>
+<p>/kind cleanup
+/sig instrumentation
+/sig auth</p>
+<h4 id="what-this-pr-does--why-we-need-it-2">What this PR does / why we need it:</h4>
+<p>The timestamp unit test sets the gauge directly, so it does not verify that the authentication-config reload recorders write or update it. Replace that setup with actual success/fai…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/144533">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-11-29</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes144532-client-goutilretry-add-context-aware-retry-helpers">kubernetes/kubernetes#144532: client-go/util/retry: add context-aware retry helpers</h3>
+<p>What type of PR is this?
+/kind feature /sig api-machinery</p>
+<p>What this PR does / why we need it:
+retry.OnError and retry.RetryOnConflict don’t take a context, so their backoff keeps sleeping after a caller’s context is canceled. That can delay controller shutdown.</p>
+<p>This PR adds context-aware variants …</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/144532">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-11-29</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: Yes</li>
+</ul>
+<h3 id="kuberneteskubernetes144531-client-go-defer-deltafifo-sync-notification-until-processing-completes">kubernetes/kubernetes#144531: client-go: defer DeltaFIFO sync notification until processing completes</h3>
+<h4 id="what-type-of-pr-is-this-3">What type of PR is this?</h4>
+<p>/kind bug
+/sig api-machinery</p>
+<h4 id="what-this-pr-does--why-we-need-it-3">What this PR does / why we need it</h4>
+<p>DeltaFIFO.Pop decrements initialPopulationCount and closes its sync channel before invoking the processing callback for the final initial-list item. A consumer waiting on HasSyncedChecker().Done() c…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/144531">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-11-29</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes144529-component-base-add-behavioral-tests-for-workqueue-prometheus-metrics">kubernetes/kubernetes#144529: component-base: add behavioral tests for workqueue Prometheus metrics</h3>
+<h4 id="what-type-of-pr-is-this-4">What type of PR is this?</h4>
+<p>/kind cleanup
+/sig instrumentation</p>
+<h4 id="what-this-pr-does--why-we-need-it-4">What this PR does / why we need it:</h4>
+<p>Adds behavioral unit tests in <code>staging/src/k8s.io/component-base/metrics/prometheus/workqueue/metrics_test.go</code> covering all seven BETA <code>workqueue_*</code> Prometheus metrics wired through `promethe…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/144529">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-11-29</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes144528-poc-demonstrate-v1380-alpha0---alpha1---beta0-transitions">kubernetes/kubernetes#144528: POC: demonstrate v1.38.0-alpha.0 -> alpha.1 -> beta.0 transitions</h3>
+<h4 id="what-type-of-pr-is-this-5">What type of PR is this?</h4>
+<p>/kind cleanup</p>
+<h4 id="what-this-pr-does--why-we-need-it-5">What this PR does / why we need it:</h4>
+<p>This demonstrates what future version bump commits will look like when using <a href="https://github.com/kubernetes/kubernetes/pull/144124">https://github.com/kubernetes/kubernetes/pull/144124</a>.</p>
+<h4 id="which-issues-this-pr-is-related-to">Which issue(s) this PR is related to:</h4>
+<p>N/A</p>
+<h4 id="special-notes-for-your-rev">Special notes for your rev…</h4>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/144528">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-11-29</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes144525-kubeadm-delete-the-etcd-member-data-directory-after-cleanup-node">kubernetes/kubernetes#144525: kubeadm: delete the etcd member data directory after cleanup-node</h3>
+<p>/kind bug
+/area kubeadm
+/sig cluster-lifecycle</p>
+<p><strong>What this PR does / why we need it</strong>:</p>
+<p><code>remove-etcd-member</code> deletes the contents of the etcd data directory before
+<code>cleanup-node</code> removes the containers over CRI. The local etcd member is gone by
+then, so the API server stops answering, and a CNI plu…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/144525">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-11-29</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubectl1916-feature-request-distinguish-scaling-and-version-updates-in-kubectl-rollout-status-output">kubernetes/kubectl#1916: Feature Request: Distinguish Scaling and Version Updates in kubectl rollout status Output</h3>
+<p>/area kubectl</p>
+<p>@kubernetes/sig-cli-feature-requests</p>
+<h3 id="problem-statement">Problem Statement</h3>
+<p>Currently, <code>kubectl rollout status deployment &#x3C;deployment-name></code> can display the same success message for different Deployment operations:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>deployment "demo-app" successfully rolled out</span></span></code></pre>
+<p>However, these operations…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubectl/issues/1916">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-11-29</li>
+<li>Comments: 5</li>
+<li>State: open</li>
+</ul>
+<h3 id="kuberneteswebsite59844-pt-br-add-conceptsworkloadsmanagementmd">kubernetes/website#59844: [pt-br] Add concepts/workloads/management.md</h3>
+<p>Adds the Brazilian Portuguese (pt-br) localization of the <a href="https://kubernetes.io/docs/concepts/workloads/management/">Managing Workloads</a>, based on the current English source.</p>
+<p>/language pt
+/kind feature
+/area localization
+/sig docs
+/assign</p>
+<p>🔗 <a href="https://github.com/kubernetes/website/issues/59844">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-11-30</li>
+<li>Comments: 1</li>
+<li>State: open</li>
+</ul>
+<h3 id="kuberneteswebsite59843-pt-br-add-conceptsworkloadsautoscalingmd">kubernetes/website#59843: [pt-br] Add concepts/workloads/autoscaling.md</h3>
+<p>Adds the Brazilian Portuguese (pt-br) localization of the <a href="https://kubernetes.io/docs/concepts/workloads/autoscaling/">Autoscaling Workloads</a>, based on the current English source.</p>
+<p>/language pt
+/kind feature
+/area localization
+/sig docs
+/assign</p>
+<p>🔗 <a href="https://github.com/kubernetes/website/issues/59843">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-11-30</li>
+<li>Comments: 1</li>
+<li>State: open</li>
+</ul>
+<h3 id="kuberneteswebsite59577-blog-post-both-kubectl-apply-urls-in-fine-grained-supplementalgroups-control-return-404">kubernetes/website#59577: Blog post: both kubectl apply URLs in “Fine-grained SupplementalGroups control” return 404</h3>
+<p>The blog post “Kubernetes 1.31: Fine-grained SupplementalGroups control” gives two commands to try the feature:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>kubectl apply -f https://k8s.io/blog/2024-08-22-Fine-grained-SupplementalGroups-control/implicit-groups.yaml</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>kubectl apply -f https://k8s.io/blog/2024-08-22-Fine-grained-Supplemental...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/website/issues/59577)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-11-29</span></span>
+<span class="line"><span>- Comments: 2</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/website#59578: Fix 404 kubectl apply URLs in SupplementalGroups blog post</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Fixes #59577. The two kubectl apply URLs in the "Fine-grained SupplementalGroups control" blog post return 404. This changes them to the canonical addresses, which return 200. The same broken URLs also appear in the Japanese and Chinese translations of the post; I have left those for the localizatio...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/website/pull/59578)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-11-29</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/release#4649: Bump the actions group with 5 updates</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Bumps the actions group with 5 updates:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>| Package | From | To |</span></span>
+<span class="line"><span>| --- | --- | --- |</span></span>
+<span class="line"><span>| [github/codeql-action/init](https://github.com/github/codeql-action) | `4.39.4` | `4.39.5` |</span></span>
+<span class="line"><span>| [github/codeql-action/autobuild](https://github.com/github/codeql-action) | `4.39.4` | `4.39.5` |</span></span>
+<span class="line"><span>| [github/codeql-act...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/release/pull/4649)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-11-30</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/release#4648: Bump google.golang.org/api from 0.316.0 to 0.317.0</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Bumps [google.golang.org/api](https://github.com/googleapis/google-api-go-client) from 0.316.0 to 0.317.0.</span></span>
+<span class="line"><span>&#x3C;details></span></span>
+<span class="line"><span>&#x3C;summary>Release notes&#x3C;/summary></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;em>Sourced from &#x3C;a href="https://github.com/googleapis/google-api-go-client/releases">google.golang.org/api's releases&#x3C;/a>.&#x3C;/em>&#x3C;/p></span></span>
+<span class="line"><span>&#x3C;blockquote></span></span>
+<span class="line"><span>...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/release/pull/4648)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-11-30</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/release#4647: Bump github.com/policylabs/signer from 0.6.8 to 0.7.0</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Bumps [github.com/policylabs/signer](https://github.com/policylabs/signer) from 0.6.8 to 0.7.0.</span></span>
+<span class="line"><span>&#x3C;details></span></span>
+<span class="line"><span>&#x3C;summary>Release notes&#x3C;/summary></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;em>Sourced from &#x3C;a href="https://github.com/policylabs/signer/releases">github.com/policylabs/signer's releases&#x3C;/a>.&#x3C;/em>&#x3C;/p></span></span>
+<span class="line"><span>&#x3C;blockquote></span></span>
+<span class="line"><span>&#x3C;h2>v0.7.0&#x3C;/h2></span></span>
+<span class="line"><span>&#x3C;h...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/release/pull/4647)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-11-30</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/release#4646: Bump the all group with 2 updates</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Bumps the all group with 2 updates: [github.com/sigstore/cosign/v3](https://github.com/sigstore/cosign) and [k8s.io/apimachinery](https://github.com/kubernetes/apimachinery).</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Updates `github.com/sigstore/cosign/v3` from 3.1.4 to 3.1.6</span></span>
+<span class="line"><span>&#x3C;details></span></span>
+<span class="line"><span>&#x3C;summary>Release notes&#x3C;/summary></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;em>Sourced from &#x3C;...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/release/pull/4646)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-11-30</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kube-state-metrics#3231: perf: return memory to the OS after the stores list their resources</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**What this PR does / why we need it:**</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>A full list holds every listed object at once, so the heap grows to fit the whole resource. Once the store keeps only the generated metrics, most of that heap is free, but the Go runtime keeps it mapped:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>- After the next GC, the heap goal is twice the live h...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kube-state-metrics/pull/3231)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-11-29</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/autoscaler#10752: [VPA] Bump module cyphar.com/go-pathrs to v0.2.7 (vpa-release-1.7)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>This PR contains the following updates:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>| Package | Change | [Age](https://docs.renovatebot.com/merge-confidence/) | [Confidence](https://docs.renovatebot.com/merge-confidence/) |</span></span>
+<span class="line"><span>|---|---|---|---|</span></span>
+<span class="line"><span>| [cyphar.com/go-pathrs](https://redirect.github.com/cyphar/libpathrs) | `v0.2.6` → `v0.2.7` | ![age]...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/autoscaler/pull/10752)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-11-30</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/autoscaler#10751: [VPA] Bump go deps (vpa-release-1.8) (patch)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>This PR contains the following updates:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>| Package | Change | [Age](https://docs.renovatebot.com/merge-confidence/) | [Confidence](https://docs.renovatebot.com/merge-confidence/) |</span></span>
+<span class="line"><span>|---|---|---|---|</span></span>
+<span class="line"><span>| [cyphar.com/go-pathrs](https://redirect.github.com/cyphar/libpathrs) | `v0.2.6` → `v0.2.7` | ![age]...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/autoscaler/pull/10751)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-11-30</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/autoscaler#10750: [VPA] Bump go deps (master)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>This PR contains the following updates:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>| Package | Change | [Age](https://docs.renovatebot.com/merge-confidence/) | [Confidence](https://docs.renovatebot.com/merge-confidence/) | Type | Update |</span></span>
+<span class="line"><span>|---|---|---|---|---|---|</span></span>
+<span class="line"><span>| [cyphar.com/go-pathrs](https://redirect.github.com/cyphar/libpathrs) | `v0....</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/autoscaler/pull/10750)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-11-30</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/autoscaler#10749: [VPA] Bump go tools (master)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>This PR contains the following updates:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>| Package | Type | Update | Change | [Age](https://docs.renovatebot.com/merge-confidence/) | [Confidence](https://docs.renovatebot.com/merge-confidence/) |</span></span>
+<span class="line"><span>|---|---|---|---|---|---|</span></span>
+<span class="line"><span>| [github.com/gomarkdown/markdown](https://redirect.github.com/gomarkdown/mar...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/autoscaler/pull/10749)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-11-30</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/autoscaler#10748: VPA: Add daily vulnerability scan workflow</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What type of PR is this?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>/kind dependency</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What this PR does / why we need it:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Add a workflow that reports the known vulnerabilities in VPA, to help decide when a patch release is needed.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>It runs weekly and on manual dispatch. For master and each release branch listed in .github/renovat...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/autoscaler/pull/10748)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-11-29</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>---</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>*This content was automatically collected on 2026-11-30 06:05:19*</span></span></code></pre> </div> <footer class="post-footer" data-astro-cid-z5xrqrku> <nav class="post-nav" data-astro-cid-z5xrqrku> <a href="/en/posts" class="back-link" data-astro-cid-z5xrqrku>← Back to Posts</a> </nav> </footer> </article>  </main> <footer data-astro-cid-sz7xmlte> <div class="footer-content" data-astro-cid-sz7xmlte> <p class="copyright" data-astro-cid-sz7xmlte> © 2026 Upstream Lens. All rights reserved. </p> <p class="disclaimer-note" data-astro-cid-sz7xmlte> This site is not affiliated with any specific foundation, organization, or project. </p> <nav class="footer-nav" data-astro-cid-sz7xmlte> <a href="/en/disclaimer" data-astro-cid-sz7xmlte>Disclaimer</a> <span class="separator" data-astro-cid-sz7xmlte>•</span> <a href="/en/author" data-astro-cid-sz7xmlte>Author</a> <span class="separator" data-astro-cid-sz7xmlte>•</span> <a href="https://github.com/kkomazaw/upstreamlens.io" target="_blank" rel="noopener noreferrer" data-astro-cid-sz7xmlte>GitHub</a> </nav> </div> </footer>  </div> </body></html> 

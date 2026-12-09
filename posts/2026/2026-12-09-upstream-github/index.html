@@ -1,0 +1,398 @@
+<!DOCTYPE html><html lang="ja"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="CNCF upstream activity from github"><title>Upstream Github - 2026-12-09 | Upstream Lens</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"><style>.post[data-astro-cid-egg7nqdx]{max-width:100%}.post-header[data-astro-cid-egg7nqdx]{margin-bottom:3rem;padding-bottom:2rem;border-bottom:2px solid var(--border-color)}.post-header[data-astro-cid-egg7nqdx] h1[data-astro-cid-egg7nqdx]{margin:0 0 1rem}.post-meta[data-astro-cid-egg7nqdx]{display:flex;gap:1rem;align-items:center;font-size:.875rem;color:var(--text-secondary);margin-bottom:1rem}.category[data-astro-cid-egg7nqdx]{background-color:var(--code-bg);padding:.25rem .75rem;border-radius:3px;font-weight:600;color:var(--text-color)}.tags[data-astro-cid-egg7nqdx]{display:flex;flex-wrap:wrap;gap:.5rem}.tag[data-astro-cid-egg7nqdx]{background-color:var(--border-color);color:var(--text-color);padding:.25rem .75rem;border-radius:3px;font-size:.875rem}.post-content[data-astro-cid-egg7nqdx]{margin:3rem 0;line-height:1.8}.post-content[data-astro-cid-egg7nqdx] h2{margin-top:3rem}.post-content[data-astro-cid-egg7nqdx] h3{margin-top:2rem}.post-content[data-astro-cid-egg7nqdx] img{max-width:100%;height:auto;border-radius:4px;margin:2rem 0}.post-content[data-astro-cid-egg7nqdx] blockquote{border-left:4px solid var(--accent-color);padding-left:1.5rem;margin:2rem 0;color:var(--text-secondary);font-style:italic}.post-footer[data-astro-cid-egg7nqdx]{margin-top:4rem;padding-top:2rem;border-top:1px solid var(--border-color)}.post-nav[data-astro-cid-egg7nqdx]{text-align:center}.back-link[data-astro-cid-egg7nqdx]{color:var(--link-color);text-decoration:none;font-weight:600}.back-link[data-astro-cid-egg7nqdx]:hover{color:var(--link-hover);text-decoration:underline}@media(max-width:768px){.post-header[data-astro-cid-egg7nqdx]{margin-bottom:2rem;padding-bottom:1.5rem}.post-header[data-astro-cid-egg7nqdx] h1[data-astro-cid-egg7nqdx]{font-size:1.75rem;line-height:1.3}.post-meta[data-astro-cid-egg7nqdx]{flex-direction:column;align-items:flex-start;gap:.5rem}.post-content[data-astro-cid-egg7nqdx]{margin:2rem 0}.post-content[data-astro-cid-egg7nqdx] h2{margin-top:2rem}.post-content[data-astro-cid-egg7nqdx] h3{margin-top:1.5rem}.post-content[data-astro-cid-egg7nqdx] blockquote{padding-left:1rem;margin:1.5rem 0;font-size:.95rem}.post-content[data-astro-cid-egg7nqdx] pre{margin:1.5rem -1.25rem;border-radius:0;font-size:.875rem}.post-footer[data-astro-cid-egg7nqdx]{margin-top:3rem}.tags[data-astro-cid-egg7nqdx]{gap:.375rem}.tag[data-astro-cid-egg7nqdx]{font-size:.8125rem;padding:.2rem .625rem}}@media(max-width:480px){.post-header[data-astro-cid-egg7nqdx] h1[data-astro-cid-egg7nqdx]{font-size:1.5rem}.post-content[data-astro-cid-egg7nqdx] pre{font-size:.8125rem}}
+</style>
+<link rel="stylesheet" href="/_astro/about.Mt-9HUYb.css"></head> <body> <div class="container"> <header data-astro-cid-3ef6ksr2> <div class="header-top" data-astro-cid-3ef6ksr2> <div class="header-content" data-astro-cid-3ef6ksr2> <div class="site-title" data-astro-cid-3ef6ksr2> <a href="/" data-astro-cid-3ef6ksr2>Upstream Lens</a> </div> <p class="tagline" data-astro-cid-3ef6ksr2>Seeing decisions before code is written</p> </div> <div class="language-switcher" data-astro-cid-a2mxz4y6> <a href="/posts/2026/2026-12-09-upstream-github/" class="lang-link active" aria-current="page" data-astro-cid-a2mxz4y6> 日本語 </a><a href="/en/posts/2026/2026-12-09-upstream-github/" class="lang-link" data-astro-cid-a2mxz4y6> English </a> </div>  </div> <nav data-astro-cid-pux6a34n> <button class="mobile-menu-toggle" aria-label="メニュー" id="mobile-menu-toggle" data-astro-cid-pux6a34n> <span class="hamburger" data-astro-cid-pux6a34n></span> </button> <ul id="nav-menu" data-astro-cid-pux6a34n> <li data-astro-cid-pux6a34n> <a href="/" class="nav-link" data-astro-cid-pux6a34n> Home </a> </li><li data-astro-cid-pux6a34n> <a href="/philosophy" class="nav-link" data-astro-cid-pux6a34n> Philosophy </a> </li><li data-astro-cid-pux6a34n> <a href="/posts" class="nav-link active" aria-current="page" data-astro-cid-pux6a34n> Posts </a> </li><li data-astro-cid-pux6a34n> <a href="/stories" class="nav-link" data-astro-cid-pux6a34n> Stories </a> </li><li data-astro-cid-pux6a34n> <a href="/about" class="nav-link" data-astro-cid-pux6a34n> About </a> </li> </ul> </nav> <script type="module">const e=document.getElementById("mobile-menu-toggle"),n=document.getElementById("nav-menu");e&&n&&(e.addEventListener("click",()=>{const t=n.classList.toggle("open");e.classList.toggle("open"),e.setAttribute("aria-expanded",t.toString())}),n.querySelectorAll("a").forEach(t=>{t.addEventListener("click",()=>{n.classList.remove("open"),e.classList.remove("open"),e.setAttribute("aria-expanded","false")})}),document.addEventListener("click",t=>{!e.contains(t.target)&&!n.contains(t.target)&&(n.classList.remove("open"),e.classList.remove("open"),e.setAttribute("aria-expanded","false"))}));</script>  </header>  <main>  <article class="post" data-astro-cid-egg7nqdx> <header class="post-header" data-astro-cid-egg7nqdx> <h1 data-astro-cid-egg7nqdx>Upstream Github - 2026-12-09</h1> <div class="post-meta" data-astro-cid-egg7nqdx> <time datetime="2026-12-09T00:00:00.000Z" data-astro-cid-egg7nqdx> 2026年12月9日 </time> <span class="category" data-astro-cid-egg7nqdx>Notes</span> </div> <div class="tags" data-astro-cid-egg7nqdx> <span class="tag" data-astro-cid-egg7nqdx>upstream</span><span class="tag" data-astro-cid-egg7nqdx>CNCF</span><span class="tag" data-astro-cid-egg7nqdx>kubernetes</span><span class="tag" data-astro-cid-egg7nqdx>issue</span><span class="tag" data-astro-cid-egg7nqdx>language/es</span><span class="tag" data-astro-cid-egg7nqdx>needs-triage</span><span class="tag" data-astro-cid-egg7nqdx>website</span><span class="tag" data-astro-cid-egg7nqdx>language/en</span><span class="tag" data-astro-cid-egg7nqdx>release</span><span class="tag" data-astro-cid-egg7nqdx>sig/storage</span><span class="tag" data-astro-cid-egg7nqdx>kind/feature</span><span class="tag" data-astro-cid-egg7nqdx>kind/flake</span><span class="tag" data-astro-cid-egg7nqdx>sig/testing</span><span class="tag" data-astro-cid-egg7nqdx>priority/important-longterm</span><span class="tag" data-astro-cid-egg7nqdx>kind/bug</span><span class="tag" data-astro-cid-egg7nqdx>sig/api-machinery</span><span class="tag" data-astro-cid-egg7nqdx>area/custom-resources</span><span class="tag" data-astro-cid-egg7nqdx>sig/node</span><span class="tag" data-astro-cid-egg7nqdx>pr</span><span class="tag" data-astro-cid-egg7nqdx>sig/scheduling</span><span class="tag" data-astro-cid-egg7nqdx>release-note</span><span class="tag" data-astro-cid-egg7nqdx>size/S</span><span class="tag" data-astro-cid-egg7nqdx>kind/api-change</span><span class="tag" data-astro-cid-egg7nqdx>cncf-cla: yes</span><span class="tag" data-astro-cid-egg7nqdx>needs-ok-to-test</span><span class="tag" data-astro-cid-egg7nqdx>do-not-merge/hold</span><span class="tag" data-astro-cid-egg7nqdx>needs-priority</span><span class="tag" data-astro-cid-egg7nqdx>size/L</span><span class="tag" data-astro-cid-egg7nqdx>area/test</span><span class="tag" data-astro-cid-egg7nqdx>area/release-eng</span><span class="tag" data-astro-cid-egg7nqdx>release-note-none</span><span class="tag" data-astro-cid-egg7nqdx>sig/release</span><span class="tag" data-astro-cid-egg7nqdx>area/apiserver</span><span class="tag" data-astro-cid-egg7nqdx>area/kubelet</span><span class="tag" data-astro-cid-egg7nqdx>do-not-merge/work-in-progress</span><span class="tag" data-astro-cid-egg7nqdx>sig/apps</span><span class="tag" data-astro-cid-egg7nqdx>area/code-generation</span><span class="tag" data-astro-cid-egg7nqdx>size/M</span><span class="tag" data-astro-cid-egg7nqdx>size/XS</span><span class="tag" data-astro-cid-egg7nqdx>lgtm</span><span class="tag" data-astro-cid-egg7nqdx>ok-to-test</span><span class="tag" data-astro-cid-egg7nqdx>triage/accepted</span><span class="tag" data-astro-cid-egg7nqdx>kind/cleanup</span><span class="tag" data-astro-cid-egg7nqdx>approved</span><span class="tag" data-astro-cid-egg7nqdx>area/e2e-test-framework</span><span class="tag" data-astro-cid-egg7nqdx>do-not-merge/cherry-pick-not-approved</span><span class="tag" data-astro-cid-egg7nqdx>area/provider/openstack</span><span class="tag" data-astro-cid-egg7nqdx>kops</span><span class="tag" data-astro-cid-egg7nqdx>community</span><span class="tag" data-astro-cid-egg7nqdx>kube-state-metrics</span><span class="tag" data-astro-cid-egg7nqdx>area/cluster-autoscaler</span><span class="tag" data-astro-cid-egg7nqdx>autoscaler</span><span class="tag" data-astro-cid-egg7nqdx>area/provider/magnum</span><span class="tag" data-astro-cid-egg7nqdx>area/provider/utho</span><span class="tag" data-astro-cid-egg7nqdx>area/provider/azure</span><span class="tag" data-astro-cid-egg7nqdx>size/XXL</span><span class="tag" data-astro-cid-egg7nqdx>kind/dependency</span><span class="tag" data-astro-cid-egg7nqdx>size/XL</span><span class="tag" data-astro-cid-egg7nqdx>area/vertical-pod-autoscaler</span><span class="tag" data-astro-cid-egg7nqdx>priority/important-soon</span><span class="tag" data-astro-cid-egg7nqdx>kind/documentation</span><span class="tag" data-astro-cid-egg7nqdx>sig-release</span><span class="tag" data-astro-cid-egg7nqdx>sig/network</span><span class="tag" data-astro-cid-egg7nqdx>area/access</span><span class="tag" data-astro-cid-egg7nqdx>area/infra</span><span class="tag" data-astro-cid-egg7nqdx>area/groups</span><span class="tag" data-astro-cid-egg7nqdx>sig/k8s-infra</span><span class="tag" data-astro-cid-egg7nqdx>k8s.io</span><span class="tag" data-astro-cid-egg7nqdx>sig/docs</span><span class="tag" data-astro-cid-egg7nqdx>area/github-management</span><span class="tag" data-astro-cid-egg7nqdx>org</span><span class="tag" data-astro-cid-egg7nqdx>area/jobs</span><span class="tag" data-astro-cid-egg7nqdx>area/config</span><span class="tag" data-astro-cid-egg7nqdx>area/artifacts</span><span class="tag" data-astro-cid-egg7nqdx>test-infra</span><span class="tag" data-astro-cid-egg7nqdx>prometheus</span><span class="tag" data-astro-cid-egg7nqdx>envoyproxy</span><span class="tag" data-astro-cid-egg7nqdx>gateway</span> </div> </header> <div class="post-content" data-astro-cid-egg7nqdx> <h2 id="overview">Overview</h2>
+<p>This is an automated collection of upstream activity from github.</p>
+<h2 id="-high-priority-updates">🔥 High Priority Updates</h2>
+<h3 id="kuberneteskubernetes144821-kep-4049-graduate-storagecapacityscoring-to-ga">kubernetes/kubernetes#144821: KEP-4049: Graduate StorageCapacityScoring to GA</h3>
+<!--  Thanks for sending a pull request!  Here are some tips for you:
+
+1. If this is your first time, please read our contributor guidelines: https://git.k8s.io/community/contributors/guide/first-contribution.md#your-first-contribution and developer guide https://git.k8s.io/community/contributors/de...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/144821)
+
+**Metadata:**
+- Created: 2026-12-09
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#144812: kubelet: pull image volumes only once on pod startup
+
+#### What type of PR is this?
+
+/kind bug
+/sig node
+
+#### What this PR does / why we need it:
+
+To align closer to the original KEP-4639, pull image volumes with pullPolicy: Always only once on pod startup, and not again when a container crashloops. Modify the API description to match the KEP.
+
+Also, ...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/144812)
+
+**Metadata:**
+- Created: 2026-12-09
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/autoscaler#10816: azure: remove legacy E2E tests
+
+#### What type of PR is this?
+
+&#x3C;!--
+Add one of the following kinds:
+/kind bug
+/kind dependency
+/kind cleanup
+/kind documentation
+/kind feature
+
+Optionally add one or more of the following kinds if applicable:
+/kind api-change
+/kind deprecation
+/kind failing-test
+/kind flake
+/kind regression
+-->
+<p>/ki…</p>
+<p>🔗 <a href="https://github.com/kubernetes/autoscaler/pull/10816">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-09</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kubernetesautoscaler10815-cluster-autoscaler-release-134-azure-migrate-to-track-2-sdk-and-azclient-v0143">kubernetes/autoscaler#10815: [cluster-autoscaler-release-1.34] azure: migrate to track-2 SDK and azclient v0.14.3</h3>
+<h4 id="what-type-of-pr-is-this">What type of PR is this?</h4>
+<!--
+Add one of the following kinds:
+/kind bug
+/kind dependency
+/kind cleanup
+/kind documentation
+/kind feature
+
+Optionally add one or more of the following kinds if applicable:
+/kind api-change
+/kind deprecation
+/kind failing-test
+/kind flake
+/kind regression
+-->
+<p>/ki…</p>
+<p>🔗 <a href="https://github.com/kubernetes/autoscaler/pull/10815">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-08</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kubernetesautoscaler10810-wip-vpa-handle-dra-node-allocatable-resources-kep-5517">kubernetes/autoscaler#10810: [WIP] VPA: handle DRA node allocatable resources (KEP-5517)</h3>
+<h4 id="what-type-of-pr-is-this-1">What type of PR is this?</h4>
+<p>/kind feature</p>
+<h4 id="what-this-pr-does--why-we-need-it">What this PR does / why we need it:</h4>
+<p>With KEP-5517, a pod can get CPU and memory through its DRA claims. The node reserves them on top of the requests in the pod spec. VPA recommends requests that cover all the usage of a container, so the usage that…</p>
+<p>🔗 <a href="https://github.com/kubernetes/autoscaler/pull/10810">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-08</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: Yes</li>
+</ul>
+<h3 id="kubernetesk8sio10295-add-gateway-api-securitykubernetesio-mailing-list">kubernetes/k8s.io#10295: Add <a href="mailto:gateway-api-security@kubernetes.io">gateway-api-security@kubernetes.io</a> mailing list</h3>
+<p><strong>What this PR does / why we need it</strong>:</p>
+<p>Adds a private mailing list (<code>gateway-api-security@kubernetes.io</code>) for the new Gateway API Security Response Committee under SIG Network to handle confidential vulnerability reports, triage, and embargoed security coordination.</p>
+<p>/sig network
+/area infra
+/cc @…</p>
+<p>🔗 <a href="https://github.com/kubernetes/k8s.io/pull/10295">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-08</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h2 id="updates">Updates</h2>
+<h3 id="kuberneteswebsite60452-es-inconsistent-podpod-and-ficheroarchivo-in-spanish-pages">kubernetes/website#60452: [es] Inconsistent “pod”/“Pod” and “fichero”/“archivo” in Spanish pages</h3>
+<p><strong>This is a Bug Report</strong></p>
+<p><strong>Problem:</strong></p>
+<p>The Spanish localization guide lists <code>Pod</code> (capitalised) as a Kubernetes object that is not translated, and translates <em>file</em> as «archivo»: <a href="https://kubernetes.io/es/docs/contribute/localization_es/">https://kubernetes.io/es/docs/contribute/localization_es/</a></p>
+<p>In 10 Spanish pages I checked, the object is written in lower…</p>
+<p>🔗 <a href="https://github.com/kubernetes/website/issues/60452">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-08</li>
+<li>Comments: 1</li>
+<li>State: open</li>
+</ul>
+<h3 id="kuberneteswebsite60450-inconsistencies-in-secret-configuration-examples">kubernetes/website#60450: Inconsistencies in Secret configuration examples</h3>
+<h3 id="description">Description</h3>
+<p>While reviewing the Kubernetes documentation page [<a href="https://kubernetes.io/docs/tasks/configmap-secret/managing-secret-configuration/">Managing Secrets using Configuration File</a>](<a href="https://kubernetes.io/docs/tasks/configmap-secret/managing-secret-configuration/">https://kubernetes.io/docs/tasks/configmap-secret/managing-secret-configuration/</a>), I noticed two inconsis…</p>
+<p>🔗 <a href="https://github.com/kubernetes/website/issues/60450">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-08</li>
+<li>Comments: 3</li>
+<li>State: open</li>
+</ul>
+<h3 id="kuberneteswebsite60448-docs-incorrect-link-to-prometheus-exposition-formats-documentation">kubernetes/website#60448: [Docs] Incorrect link to Prometheus exposition formats documentation</h3>
+<h2 id="description-1">Description</h2>
+<p>In the [<a href="https://kubernetes.io/docs/concepts/cluster-administration/system-metrics/">System Metrics documentation</a>](<a href="https://kubernetes.io/docs/concepts/cluster-administration/system-metrics/">https://kubernetes.io/docs/concepts/cluster-administration/system-metrics/</a>), at line 317, the hyperlink to the Prometheus documentation for exposition formats redirects…</p>
+<p>🔗 <a href="https://github.com/kubernetes/website/issues/60448">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-08</li>
+<li>Comments: 2</li>
+<li>State: open</li>
+</ul>
+<h3 id="kuberneteskubernetes-v1374">kubernetes/kubernetes: v1.37.4</h3>
+<p>See <a href="https://groups.google.com/forum/#!forum/kubernetes-announce">kubernetes-announce@</a>. Additional binary downloads are linked in the <a href="https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.37.md">CHANGELOG</a>.</p>
+<p>See the <a href="https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.37.md">CHANGELOG</a> for more details.</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/releases/tag/v1.37.4">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Version: v1.37.4</li>
+<li>Published: 2026-12-09</li>
+<li>Prerelease: No</li>
+</ul>
+<h3 id="kuberneteskubernetes-v1368">kubernetes/kubernetes: v1.36.8</h3>
+<p>See <a href="https://groups.google.com/forum/#!forum/kubernetes-announce">kubernetes-announce@</a>. Additional binary downloads are linked in the <a href="https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.36.md">CHANGELOG</a>.</p>
+<p>See the <a href="https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.36.md">CHANGELOG</a> for more details.</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/releases/tag/v1.36.8">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Version: v1.36.8</li>
+<li>Published: 2026-12-09</li>
+<li>Prerelease: No</li>
+</ul>
+<h3 id="kuberneteskubernetes-v13512">kubernetes/kubernetes: v1.35.12</h3>
+<p>See <a href="https://groups.google.com/forum/#!forum/kubernetes-announce">kubernetes-announce@</a>. Additional binary downloads are linked in the <a href="https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.35.md">CHANGELOG</a>.</p>
+<p>See the <a href="https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.35.md">CHANGELOG</a> for more details.</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/releases/tag/v1.35.12">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Version: v1.35.12</li>
+<li>Published: 2026-12-09</li>
+<li>Prerelease: No</li>
+</ul>
+<h3 id="kuberneteskubernetes144819-mount-utils-add-context-aware-mount-api-using-execcommandcontext">kubernetes/kubernetes#144819: mount-utils: add context-aware Mount API using exec.CommandContext</h3>
+<h3 id="what-would-you-like-to-be-added">What would you like to be added?</h3>
+<p>Add an optional <code>ContextMounter</code> interface (extending <code>mount.Interface</code>, following the <code>MounterForceUnmounter</code> pattern) in <code>staging/src/k8s.io/mount-utils</code>:</p>
+<ul>
+<li><code>MountContext(ctx, source, target, fstype, options)</code></li>
+<li>`MountSensitiveContext(ctx, source, target, fst…</li>
+</ul>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/issues/144819">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-09</li>
+<li>Comments: 1</li>
+<li>State: open</li>
+</ul>
+<h3 id="kuberneteskubernetes144817-flaking-test-sig-testing-gce-node-bootstrap-mountertar-download-killed-by-curl-max-time-300-pushing-job-past-timeout-ci-kubernetes-gce-conformance-latest">kubernetes/kubernetes#144817: [Flaking Test] [sig testing] GCE node bootstrap: mounter.tar download killed by curl —max-time 300, pushing job past timeout (ci-kubernetes-gce-conformance-latest)</h3>
+<h3 id="which-jobs-are-flaking">Which jobs are flaking?</h3>
+<p>ci-kubernetes-gce-conformance-latest (sig-release-master-blocking, “Conformance - GCE - master”)</p>
+<h3 id="which-tests-are-flaking">Which tests are flaking?</h3>
+<p>No e2e test fails. The job times out because node bootstrap (InstallGCIMounterTools in cluster/gce/gci/configure.sh) is slow.</p>
+<h3 id="since-when-h">Since when h…</h3>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/issues/144817">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-09</li>
+<li>Comments: 4</li>
+<li>State: open</li>
+</ul>
+<h3 id="kuberneteskubernetes144815-mutatingadmissionpolicy-values-read-from-object-cannot-be-used-in-jsonpatch-value-when-matchconditions-is-evaluated-schemalesstyperef-leaks-from-condition-evaluation">kubernetes/kubernetes#144815: MutatingAdmissionPolicy: values read from object cannot be used in JSONPatch value when matchConditions is evaluated (SchemalessTypeRef leaks from condition evaluation)</h3>
+<h3 id="what-happened">What happened?</h3>
+<p>A MutatingAdmissionPolicy that has <code>matchConditions</code> fails when a JSONPatch <code>value</code> contains a value read from <code>object</code> (for example <code>object.spec.tolerations</code>). The request is denied with:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>The pods "test" is invalid: : policy 'copy-tolerations' with binding 'copy-tolerations...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/issues/144815)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-09</span></span>
+<span class="line"><span>- Comments: 2</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#144814: CRD CEL rule cost estimate is MaxUint64 for `url(...).getQuery()['k'][0]` even with maxLength, so the CRD is rejected</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### What happened?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>A CRD validation rule that indexes into `url(...).getQuery()`, like `url(self.val1).getQuery()['k'][0].matches('^[a-z]+$')`, gets an estimated cost of `math.MaxUint64` even when `val1` has `maxLength: 300`, so the CRD is rejected.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>For context, CEL cost estimation for CRD rules r...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/issues/144814)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-09</span></span>
+<span class="line"><span>- Comments: 1</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#144809: client-go v0.37.3 silently drops min-connection-pool-size from an untouched kubeconfig cluster entry</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### What happened?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>With `kubectl v1.37.3`, running `kubectl config use-context second` removes `min-connection-pool-size: 4` from the `first` cluster entry on disk. The command succeeds without warning. A 1.38 client that later reads the same file loses the configured value.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>The field was added in...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/issues/144809)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-08</span></span>
+<span class="line"><span>- Comments: 2</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#144808: Support ephemeral-storage in PriorityClass-scoped ResourceQuotas</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### What would you like to be added?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Allow `ephemeral-storage`, `requests.ephemeral-storage`, and `limits.ephemeral-storage` to be used in `ResourceQuota` objects scoped by `PriorityClass` via `spec.scopeSelector`.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Currently, `IsResourceQuotaScopeValidForResource` in `pkg/apis/core/helper/helpers....</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/issues/144808)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-08</span></span>
+<span class="line"><span>- Comments: 1</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#144807: kube-controller-manager: --concurrent-*-syncs=0 is accepted for 10 controllers, which then do nothing</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### What happened?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>I set --concurrent-namespace-syncs=0 on a kind cluster. kube-controller-manager started fine, logged "Starting namespace controller", and never processed anything after that. Deleted namespaces stay Terminating.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>The Validate() for these options is empty, so 0 (or a negative valu...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/issues/144807)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-08</span></span>
+<span class="line"><span>- Comments: 1</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#144820: mount-utils: add ContextMounter for context-aware mount cancellation</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What type of PR is this?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>/kind feature</span></span>
+<span class="line"><span>/sig storage</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What this PR does / why we need it:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Adds an optional `ContextMounter` interface (extending `mount.Interface`, following the `MounterForceUnmounter` pattern) to `staging/src/k8s.io/mount-utils` so callers can pass a `context.Context` to...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/pull/144820)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-09</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#144818: [part3] Add riscv64 to the e2e test images build matrix</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**[part3] Add riscv64 to the e2e test images build matrix**</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**What type of PR is this?**</span></span>
+<span class="line"><span>/sig release</span></span>
+<span class="line"><span>/kind feature</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**What this PR does**</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Adds `linux/riscv64` to the e2e test images build matrix for six images whose base images are already published for riscv64 by their upstream projects, and bum...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/pull/144818)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-09</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#144816: Do not leak SchemalessTypeRef from condition evaluation into mutations</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What type of PR is this?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>/kind bug</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What this PR does / why we need it:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>When a MutatingAdmissionPolicy has `matchConditions`, values read from `object` (for example `object.spec.tolerations`) cannot be used in a JSONPatch `value`. The request is denied with:</span></span>
+<span class="line"><span></span></span></code></pre>
+<p>JSONPath valueExpression…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/144816">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-09</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes144813-kubeletdevicemanager-deregister-by-client-instance-and-close-grpc-conn-on-connect-error">kubernetes/kubernetes#144813: kubelet/devicemanager: deregister by Client instance and close gRPC conn on Connect error</h3>
+<h4 id="what-type-of-pr-is-this-2">What type of PR is this?</h4>
+<p>/kind bug
+/sig node</p>
+<h4 id="what-this-pr-does--why-we-need-it-1">What this PR does / why we need it:</h4>
+<p>Fixes two bugs in <code>pkg/kubelet/cm/devicemanager/plugin/v1beta1</code> that affect device plugins reusing a static Unix socket path (follow-up to #135437 and #139338):</p>
+<ol>
+<li>**Over-broad deregistration by `socketPat…</li>
+</ol>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/144813">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-09</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: Yes</li>
+</ul>
+<h3 id="kuberneteskubernetes144811-fix-pulled-record-lookup-to-use-repo-digests">kubernetes/kubernetes#144811: Fix pulled-record lookup to use repo digests</h3>
+<p>Fixes the credential verification bypass in #137024: the pulled-image record is filed under the digest reference returned by CRI PullImage, but MustAttemptImagePull looks it up by the CRI image ID, so the lookup misses and the image is mistaken for preloaded.</p>
+<p>This patch resolves the record through …</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/144811">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-09</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes144810-volume-log-markfailederror-instead-of-nil-err-in-node-expander">kubernetes/kubernetes#144810: volume: log markFailedError instead of nil err in node expander</h3>
+<h4 id="what-type-of-pr-is-this-3">What type of PR is this?</h4>
+<p>/kind bug
+/sig storage</p>
+<h4 id="what-this-pr-does--why-we-need-it-2">What this PR does / why we need it:</h4>
+<p>When node volume expansion fails with a final error, <code>expandOnPlugin</code> marks the PVC as infeasible or failed. If that status update fails as well, the kubelet logs it, but the log call passes <code>err</code> instea…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/144810">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-08</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: Yes</li>
+</ul>
+<h3 id="kuberneteskubernetes144806-kubelet-fail-pending-restartpolicynever-pods-when-sandbox-dies-after-container-creation">kubernetes/kubernetes#144806: kubelet: fail Pending RestartPolicy=Never pods when sandbox dies after container creation</h3>
+<h4 id="what-type-of-pr-is-this-4">What type of PR is this?</h4>
+<p>/kind bug
+/sig node</p>
+<h4 id="what-this-pr-does--why-we-need-it-3">What this PR does / why we need it:</h4>
+<p>A pod with <code>restartPolicy: Never</code> and an init container can remain stuck in <code>Pending</code> (<code>PodInitializing</code>) forever if the pod sandbox / runtime shim dies after the init container exits <code>0</code> and before the mai…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/144806">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-08</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes144805-cri-client-join-split-log-lines-per-stream-before-writing-them">kubernetes/kubernetes#144805: cri-client: join split log lines per stream before writing them</h3>
+ </div> <footer class="post-footer" data-astro-cid-egg7nqdx> <nav class="post-nav" data-astro-cid-egg7nqdx> <a href="/posts" class="back-link" data-astro-cid-egg7nqdx>← 記事一覧に戻る</a> </nav> </footer> </article>  </main> <footer data-astro-cid-sz7xmlte> <div class="footer-content" data-astro-cid-sz7xmlte> <p class="copyright" data-astro-cid-sz7xmlte> © 2026 Upstream Lens. All rights reserved. </p> <p class="disclaimer-note" data-astro-cid-sz7xmlte> This site is not affiliated with any specific foundation, organization, or project. </p> <nav class="footer-nav" data-astro-cid-sz7xmlte> <a href="/disclaimer" data-astro-cid-sz7xmlte>Disclaimer</a> <span class="separator" data-astro-cid-sz7xmlte>•</span> <a href="/author" data-astro-cid-sz7xmlte>Author</a> <span class="separator" data-astro-cid-sz7xmlte>•</span> <a href="https://github.com/kkomazaw/upstreamlens.io" target="_blank" rel="noopener noreferrer" data-astro-cid-sz7xmlte>GitHub</a> </nav> </div> </footer>  </div> </body></html> 

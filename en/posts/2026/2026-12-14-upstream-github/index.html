@@ -1,0 +1,440 @@
+<!DOCTYPE html><html lang="ja"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="CNCF upstream activity from github"><title>Upstream Github - 2026-12-14 | Upstream Lens</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"><style>.post[data-astro-cid-z5xrqrku]{max-width:100%}.post-header[data-astro-cid-z5xrqrku]{margin-bottom:3rem;padding-bottom:2rem;border-bottom:2px solid var(--border-color)}.post-header[data-astro-cid-z5xrqrku] h1[data-astro-cid-z5xrqrku]{margin:0 0 1rem}.post-meta[data-astro-cid-z5xrqrku]{display:flex;gap:1rem;align-items:center;font-size:.875rem;color:var(--text-secondary);margin-bottom:1rem}.category[data-astro-cid-z5xrqrku]{background-color:var(--code-bg);padding:.25rem .75rem;border-radius:3px;font-weight:600;color:var(--text-color)}.tags[data-astro-cid-z5xrqrku]{display:flex;flex-wrap:wrap;gap:.5rem}.tag[data-astro-cid-z5xrqrku]{background-color:var(--border-color);color:var(--text-color);padding:.25rem .75rem;border-radius:3px;font-size:.875rem}.post-content[data-astro-cid-z5xrqrku]{margin:3rem 0;line-height:1.8}.post-content[data-astro-cid-z5xrqrku] h2{margin-top:3rem}.post-content[data-astro-cid-z5xrqrku] h3{margin-top:2rem}.post-content[data-astro-cid-z5xrqrku] img{max-width:100%;height:auto;border-radius:4px;margin:2rem 0}.post-content[data-astro-cid-z5xrqrku] blockquote{border-left:4px solid var(--accent-color);padding-left:1.5rem;margin:2rem 0;color:var(--text-secondary);font-style:italic}.post-footer[data-astro-cid-z5xrqrku]{margin-top:4rem;padding-top:2rem;border-top:1px solid var(--border-color)}.post-nav[data-astro-cid-z5xrqrku]{text-align:center}.back-link[data-astro-cid-z5xrqrku]{color:var(--link-color);text-decoration:none;font-weight:600}.back-link[data-astro-cid-z5xrqrku]:hover{color:var(--link-hover);text-decoration:underline}@media(max-width:768px){.post-header[data-astro-cid-z5xrqrku]{margin-bottom:2rem;padding-bottom:1.5rem}.post-header[data-astro-cid-z5xrqrku] h1[data-astro-cid-z5xrqrku]{font-size:1.75rem;line-height:1.3}.post-meta[data-astro-cid-z5xrqrku]{flex-direction:column;align-items:flex-start;gap:.5rem}.post-content[data-astro-cid-z5xrqrku]{margin:2rem 0}.post-content[data-astro-cid-z5xrqrku] h2{margin-top:2rem}.post-content[data-astro-cid-z5xrqrku] h3{margin-top:1.5rem}.post-content[data-astro-cid-z5xrqrku] blockquote{padding-left:1rem;margin:1.5rem 0;font-size:.95rem}.post-content[data-astro-cid-z5xrqrku] pre{margin:1.5rem -1.25rem;border-radius:0;font-size:.875rem}.post-footer[data-astro-cid-z5xrqrku]{margin-top:3rem}.tags[data-astro-cid-z5xrqrku]{gap:.375rem}.tag[data-astro-cid-z5xrqrku]{font-size:.8125rem;padding:.2rem .625rem}}@media(max-width:480px){.post-header[data-astro-cid-z5xrqrku] h1[data-astro-cid-z5xrqrku]{font-size:1.5rem}.post-content[data-astro-cid-z5xrqrku] pre{font-size:.8125rem}}
+</style>
+<link rel="stylesheet" href="/_astro/about.Mt-9HUYb.css"></head> <body> <div class="container"> <header data-astro-cid-3ef6ksr2> <div class="header-top" data-astro-cid-3ef6ksr2> <div class="header-content" data-astro-cid-3ef6ksr2> <div class="site-title" data-astro-cid-3ef6ksr2> <a href="/en/" data-astro-cid-3ef6ksr2>Upstream Lens</a> </div> <p class="tagline" data-astro-cid-3ef6ksr2>Seeing decisions before code is written</p> </div> <div class="language-switcher" data-astro-cid-a2mxz4y6> <a href="/posts/2026/2026-12-14-upstream-github/" class="lang-link" data-astro-cid-a2mxz4y6> 日本語 </a><a href="/en/posts/2026/2026-12-14-upstream-github/" class="lang-link active" aria-current="page" data-astro-cid-a2mxz4y6> English </a> </div>  </div> <nav data-astro-cid-pux6a34n> <button class="mobile-menu-toggle" aria-label="メニュー" id="mobile-menu-toggle" data-astro-cid-pux6a34n> <span class="hamburger" data-astro-cid-pux6a34n></span> </button> <ul id="nav-menu" data-astro-cid-pux6a34n> <li data-astro-cid-pux6a34n> <a href="/en/" class="nav-link" data-astro-cid-pux6a34n> Home </a> </li><li data-astro-cid-pux6a34n> <a href="/en/philosophy" class="nav-link" data-astro-cid-pux6a34n> Philosophy </a> </li><li data-astro-cid-pux6a34n> <a href="/en/posts" class="nav-link active" aria-current="page" data-astro-cid-pux6a34n> Posts </a> </li><li data-astro-cid-pux6a34n> <a href="/en/stories" class="nav-link" data-astro-cid-pux6a34n> Stories </a> </li><li data-astro-cid-pux6a34n> <a href="/en/about" class="nav-link" data-astro-cid-pux6a34n> About </a> </li> </ul> </nav> <script type="module">const e=document.getElementById("mobile-menu-toggle"),n=document.getElementById("nav-menu");e&&n&&(e.addEventListener("click",()=>{const t=n.classList.toggle("open");e.classList.toggle("open"),e.setAttribute("aria-expanded",t.toString())}),n.querySelectorAll("a").forEach(t=>{t.addEventListener("click",()=>{n.classList.remove("open"),e.classList.remove("open"),e.setAttribute("aria-expanded","false")})}),document.addEventListener("click",t=>{!e.contains(t.target)&&!n.contains(t.target)&&(n.classList.remove("open"),e.classList.remove("open"),e.setAttribute("aria-expanded","false"))}));</script>  </header>  <main>  <article class="post" data-astro-cid-z5xrqrku> <header class="post-header" data-astro-cid-z5xrqrku> <h1 data-astro-cid-z5xrqrku>Upstream Github - 2026-12-14</h1> <div class="post-meta" data-astro-cid-z5xrqrku> <time datetime="2026-12-14T00:00:00.000Z" data-astro-cid-z5xrqrku> December 14, 2026 </time> <span class="category" data-astro-cid-z5xrqrku>Notes</span> </div> <div class="tags" data-astro-cid-z5xrqrku> <span class="tag" data-astro-cid-z5xrqrku>upstream</span><span class="tag" data-astro-cid-z5xrqrku>CNCF</span><span class="tag" data-astro-cid-z5xrqrku>kubernetes</span><span class="tag" data-astro-cid-z5xrqrku>pr</span><span class="tag" data-astro-cid-z5xrqrku>cncf-cla: yes</span><span class="tag" data-astro-cid-z5xrqrku>size/S</span><span class="tag" data-astro-cid-z5xrqrku>approved</span><span class="tag" data-astro-cid-z5xrqrku>sig/testing</span><span class="tag" data-astro-cid-z5xrqrku>area/jobs</span><span class="tag" data-astro-cid-z5xrqrku>sig/cloud-provider</span><span class="tag" data-astro-cid-z5xrqrku>area/config</span><span class="tag" data-astro-cid-z5xrqrku>area/kro</span><span class="tag" data-astro-cid-z5xrqrku>test-infra</span><span class="tag" data-astro-cid-z5xrqrku>issue</span><span class="tag" data-astro-cid-z5xrqrku>kind/feature</span><span class="tag" data-astro-cid-z5xrqrku>needs-triage</span><span class="tag" data-astro-cid-z5xrqrku>website</span><span class="tag" data-astro-cid-z5xrqrku>size/L</span><span class="tag" data-astro-cid-z5xrqrku>sig/docs</span><span class="tag" data-astro-cid-z5xrqrku>language/zh</span><span class="tag" data-astro-cid-z5xrqrku>area/localization</span><span class="tag" data-astro-cid-z5xrqrku>kind/bug</span><span class="tag" data-astro-cid-z5xrqrku>sig/api-machinery</span><span class="tag" data-astro-cid-z5xrqrku>sig/auth</span><span class="tag" data-astro-cid-z5xrqrku>area/kubelet</span><span class="tag" data-astro-cid-z5xrqrku>sig/node</span><span class="tag" data-astro-cid-z5xrqrku>needs-sig</span><span class="tag" data-astro-cid-z5xrqrku>sig/storage</span><span class="tag" data-astro-cid-z5xrqrku>kind/cleanup</span><span class="tag" data-astro-cid-z5xrqrku>size/XS</span><span class="tag" data-astro-cid-z5xrqrku>release-note-none</span><span class="tag" data-astro-cid-z5xrqrku>needs-ok-to-test</span><span class="tag" data-astro-cid-z5xrqrku>needs-priority</span><span class="tag" data-astro-cid-z5xrqrku>sig/apps</span><span class="tag" data-astro-cid-z5xrqrku>release-note</span><span class="tag" data-astro-cid-z5xrqrku>do-not-merge/needs-sig</span><span class="tag" data-astro-cid-z5xrqrku>area/test</span><span class="tag" data-astro-cid-z5xrqrku>sig/scheduling</span><span class="tag" data-astro-cid-z5xrqrku>wg/device-management</span><span class="tag" data-astro-cid-z5xrqrku>area/kubectl</span><span class="tag" data-astro-cid-z5xrqrku>sig/cli</span><span class="tag" data-astro-cid-z5xrqrku>size/XL</span><span class="tag" data-astro-cid-z5xrqrku>do-not-merge/release-note-label-needed</span><span class="tag" data-astro-cid-z5xrqrku>do-not-merge/work-in-progress</span><span class="tag" data-astro-cid-z5xrqrku>size/M</span><span class="tag" data-astro-cid-z5xrqrku>ok-to-test</span><span class="tag" data-astro-cid-z5xrqrku>minikube</span><span class="tag" data-astro-cid-z5xrqrku>area/vertical-pod-autoscaler</span><span class="tag" data-astro-cid-z5xrqrku>triage/accepted</span><span class="tag" data-astro-cid-z5xrqrku>autoscaler</span><span class="tag" data-astro-cid-z5xrqrku>area/cluster-autoscaler</span><span class="tag" data-astro-cid-z5xrqrku>area/prow</span><span class="tag" data-astro-cid-z5xrqrku>sig/k8s-infra</span><span class="tag" data-astro-cid-z5xrqrku>k8s.io</span><span class="tag" data-astro-cid-z5xrqrku>cloud-provider-aws</span><span class="tag" data-astro-cid-z5xrqrku>lgtm</span><span class="tag" data-astro-cid-z5xrqrku>perf-tests</span><span class="tag" data-astro-cid-z5xrqrku>containerd</span><span class="tag" data-astro-cid-z5xrqrku>release</span><span class="tag" data-astro-cid-z5xrqrku>overlaybd</span> </div> </header> <div class="post-content" data-astro-cid-z5xrqrku> <h2 id="overview">Overview</h2>
+<p>This is an automated collection of upstream activity from github.</p>
+<h2 id="updates">Updates</h2>
+<h3 id="kubernetestest-infra38449-feat-add-performance-environment-for-kro">kubernetes/test-infra#38449: feat: add performance environment for kro</h3>
+<p>This is part of a performance run for kro on demand: <a href="https://github.com/kubernetes-sigs/kro/issues/610">https://github.com/kubernetes-sigs/kro/issues/610</a></p>
+<p>More information can be read about all the architecture in this pull request:</p>
+<p><a href="https://github.com/kubernetes-sigs/kro/pull/1573">https://github.com/kubernetes-sigs/kro/pull/1573</a></p>
+<p>🔗 <a href="https://github.com/kubernetes/test-infra/pull/38449">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-13</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteswebsite60963-give-each-edx-course-link-a-distinct-label-on-the-training-page">kubernetes/website#60963: Give each edX course link a distinct label on the Training page</h3>
+<p><strong>This is a Feature Request</strong></p>
+<p><strong>What would you like to be added</strong>
+On <a href="https://kubernetes.io/training/">https://kubernetes.io/training/</a>, include the course name in each of the three edX links. For example, change “Go to Course” to “Go to Introduction to Kubernetes.” The link destinations can stay unchanged.</p>
+<p><strong>Why is this needed</strong>…</p>
+<p>🔗 <a href="https://github.com/kubernetes/website/issues/60963">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-13</li>
+<li>Comments: 1</li>
+<li>State: open</li>
+</ul>
+<h3 id="kuberneteswebsite60977-zh-add-cluster-shutdown-and-restartmd">kubernetes/website#60977: [zh] Add cluster-shutdown-and-restart.md</h3>
+<p>Add zh text to:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>content/zh-cn/docs/tasks/administer-cluster/cluster-shutdown-and-restart.md</span></span></code></pre>
+<p>🔗 <a href="https://github.com/kubernetes/website/pull/60977">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-14</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes144930-client-gotoolsclientcmd-data-race-and-in-place-mutation-of-execconfig-in-directclientconfigclientconfig">kubernetes/kubernetes#144930: client-go/tools/clientcmd: data race and in-place mutation of ExecConfig in DirectClientConfig.ClientConfig()</h3>
+<h3 id="what-happened">What happened?</h3>
+<p>Calling <code>ClientConfig()</code> on a <code>DirectClientConfig</code> or <code>DeferredLoadingClientConfig</code> whose <code>AuthInfo</code> configures an <code>exec</code> credential plugin mutates the underlying <code>*clientcmdapi.ExecConfig</code> in place without copying it. This causes:</p>
+<ol>
+<li><strong>A data race</strong> when <code>ClientConfig()</code> is cal…</li>
+</ol>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/issues/144930">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-14</li>
+<li>Comments: 2</li>
+<li>State: open</li>
+</ul>
+<h3 id="kuberneteskubernetes144929-client-gotoolsclientcmd-data-race-and-in-place-mutation-of-execconfig-in-directclientconfigclientconfig">kubernetes/kubernetes#144929: client-go/tools/clientcmd: data race and in-place mutation of ExecConfig in DirectClientConfig.ClientConfig()</h3>
+<h3 id="what-happened-1">What happened?</h3>
+<p>Calling <code>ClientConfig()</code> on a <code>DirectClientConfig</code> or <code>DeferredLoadingClientConfig</code> whose <code>AuthInfo</code> configures an <code>exec</code> credential plugin mutates the underlying <code>*clientcmdapi.ExecConfig</code> in place without copying it. This causes:</p>
+<ol>
+<li><strong>A data race</strong> when <code>ClientConfig()</code> is cal…</li>
+</ol>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/issues/144929">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-14</li>
+<li>Comments: 2</li>
+<li>State: open</li>
+</ul>
+<h3 id="kuberneteskubernetes144927-pod-cgroup-left-at-the-default-cpuweight-is-counted-as-2537m-by-the-scheduler-and-by-kubelet-admission-insufficient-cpu-on-an-idle-node-then-outofcpu-for-running-pods-on-kubelet-restart">kubernetes/kubernetes#144927: Pod cgroup left at the default cpu.weight is counted as 2537m by the scheduler and by kubelet admission (“Insufficient cpu” on an idle node, then “OutOfcpu” for running pods on kubelet restart)</h3>
+<h3 id="what-happened-2">What happened?</h3>
+<p>On a single-node cluster (v1.37.2), after a reboot the scheduler refused every new pod that had a CPU request. The first such pod was created 29 minutes after the boot, and the refusals went on for 73 minutes, until I restarted k3s and with it the kubelet:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>0/1 nodes are avai...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/issues/144927)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-14</span></span>
+<span class="line"><span>- Comments: 1</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#144924: OIDC authentication in 1.35 to 1.37 rejects every token once the issuer's JWKS holds one key go-jose v2 cannot parse (for example an ML-DSA key from a 1.38 cluster)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### What happened?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>When the OIDC issuer's JWK Set contains one key that the API server cannot parse, kube-apiserver 1.35, 1.36 and 1.37 reject every token from that issuer, including RS256 tokens signed by an RSA key in the same set.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>I reproduced this with the post-quantum keys that 1.38 can publi...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/issues/144924)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-14</span></span>
+<span class="line"><span>- Comments: 1</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#144922: kubectl proxy should reject Pod port-forward requests by default</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### What would you like to be added?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Add the Pod `portforward` subresource to `kubectl proxy`'s default rejected</span></span>
+<span class="line"><span>paths, alongside `exec` and `attach`. Users who intentionally need to proxy</span></span>
+<span class="line"><span>this subresource can still supply an explicit `--reject-paths` policy.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### Why is this needed?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>A Pod port-fo...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/issues/144922)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-14</span></span>
+<span class="line"><span>- Comments: 2</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#144917: Ephemeral volume controller drops PVC deletes that arrive as tombstones</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### What happened?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>The ephemeral volume controller in kube-controller-manager recreates the PVC of a generic ephemeral volume when someone deletes it while the pod still exists. It does this in `onPVCDelete` (`pkg/controller/volume/ephemeral/controller.go`), which looks up the pods that reference t...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/issues/144917)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-13</span></span>
+<span class="line"><span>- Comments: 1</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#144931: fix(addons): replace deprecated serviceAccount with serviceAccountName in volume-snapshot-controller</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What type of PR is this?</span></span>
+<span class="line"><span>/kind cleanup</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What this PR does / why we need it:</span></span>
+<span class="line"><span>Replaces the deprecated `pod.spec.serviceAccount` field with canonical `pod.spec.serviceAccountName` in `cluster/addons/volumesnapshots/volume-snapshot-controller/volume-snapshot-controller-deployment.yaml`.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>`PodS...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/pull/144931)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-14</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#144928: Avoid fmt.Sprintf allocation in IsExtendedResourceName</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What type of PR is this?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>/kind cleanup</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What this PR does / why we need it:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>IsExtendedResourceName in pkg/apis/core/v1/helper/helpers.go and pkg/apis/core/helper/helpers.go shows up prominently in kube-scheduler CPU profiles. Currently, it formats a temporary `"requests." + name` string ...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/pull/144928)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-14</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#144926: Fix kube-apiserver startup failure on AlreadyExists in ClusterIP repair</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What type of PR is this?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>/kind bug</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What this PR does / why we need it:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>`kube-apiserver` can exit at startup if `RepairIPAddress.runOnce()` encounters `AlreadyExists` while creating an `IPAddress` object (for example, when `ipAddressLister` lags behind the allocator during startup or a c...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/pull/144926)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-14</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#144925: DRA: require allowMultipleAllocations for nodeAllocatableResources capacityKey</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What type of PR is this?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>/kind bug</span></span>
+<span class="line"><span>/sig node</span></span>
+<span class="line"><span>/sig scheduling</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What this PR does / why we need it:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Rejects `spec.devices[*].nodeAllocatableResources[*].mapping.capacityKey` in `ResourceSlice` validation unless `spec.devices[*].allowMultipleAllocations` is `true`.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>`status.allocation.devic...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/pull/144925)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-14</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#144923: kubectl proxy: reject Pod port-forward by default</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What type of PR is this?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>/kind bug</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What this PR does / why we need it:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Adds the Pod `portforward` subresource to `kubectl proxy`'s default rejected</span></span>
+<span class="line"><span>paths, alongside `exec` and `attach`. Port-forward is an active bidirectional</span></span>
+<span class="line"><span>subresource and should require an explicit filter override ra...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/pull/144923)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-14</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#144921: quota: allow ephemeral-storage in PriorityClass scope</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What type of PR is this?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>/kind feature</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What this PR does / why we need it:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Allows `ephemeral-storage`, `requests.ephemeral-storage`, and `limits.ephemeral-storage` to be used in `ResourceQuota` objects scoped by `PriorityClass` via `spec.scopeSelector`.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>`IsResourceQuotaScopeValidForRes...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/pull/144921)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-13</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#144920: WIP - scheduler: handle rejected victims in async preemption</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;!--  Thanks for sending a pull request!  Here are some tips for you:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>1. If this is your first time, please read our contributor guidelines: https://git.k8s.io/community/contributors/guide/first-contribution.md#your-first-contribution and developer guide https://git.k8s.io/community/contributors/de...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/pull/144920)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-13</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: Yes</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#144918: ephemeral: handle PVC tombstones in onPVCDelete</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What type of PR is this?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>/kind bug</span></span>
+<span class="line"><span>/sig storage</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What this PR does / why we need it:</span></span>
+<span class="line"><span>`onPVCDelete` in the ephemeral volume controller returned early when the object was not a `*v1.PersistentVolumeClaim`. A PVC delete that the informer delivers as a `cache.DeletedFinalStateUnknown` tombsto...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/pull/144918)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-13</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/minikube#24263: Bump Kubernetes version default: v1.37.4 and latest: v1.38.0-rc.1</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>This PR was auto-generated by `make update-kubernetes-version` using [update-k8s-versions.yml](https://github.com/kubernetes/minikube/tree/master/.github/workflows/update-k8s-versions.yml) CI Workflow.</span></span>
+<span class="line"><span>Please only merge if all the tests pass.</span></span>
+<span class="line"><span></span></span></code></pre>
+<p>M pkg/minikube/bootstrapper/bsutil/testdata/v1.38/c…</p>
+<p>🔗 <a href="https://github.com/kubernetes/minikube/pull/24263">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-14</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kubernetesautoscaler10873-vpa-cap-cpu-startup-boosts-at-the-container-limitrange-maximum">kubernetes/autoscaler#10873: VPA: cap CPU startup boosts at the container LimitRange maximum</h3>
+<h2 id="summary">Summary</h2>
+<p>VPA CPU startup boost can raise a container’s CPU request or proportional limit above the namespace’s container <code>LimitRange</code> maximum. The recommendation is capped before startup boost is applied, but the boost is not capped against that maximum afterward. The API server can reject the mu…</p>
+<p>🔗 <a href="https://github.com/kubernetes/autoscaler/issues/10873">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-14</li>
+<li>Comments: 2</li>
+<li>State: open</li>
+</ul>
+<h3 id="kubernetesautoscaler10865-scaleway-reject-target-decreases-below-the-existing-node-count">kubernetes/autoscaler#10865: Scaleway: reject target decreases below the existing node count</h3>
+<h4 id="what-type-of-pr-is-this">What type of PR is this?</h4>
+<p>/kind bug
+/area cluster-autoscaler</p>
+<h4 id="what-this-pr-does--why-we-need-it">What this PR does / why we need it:</h4>
+<p>When a scale-up from 5 to 8 times out after two nodes join, the autoscaler can ask the original node group to revert the full increase. Scaleway would send a target of 5 even though the pool …</p>
+<p>🔗 <a href="https://github.com/kubernetes/autoscaler/pull/10865">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-13</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kubernetesautoscaler10864-civo-dont-decrease-target-size-below-existing-nodes">kubernetes/autoscaler#10864: civo: don’t decrease target size below existing nodes</h3>
+<h4 id="what-type-of-pr-is-this-1">What type of PR is this?</h4>
+<p>/kind bug
+/area provider/civo</p>
+<h4 id="what-this-pr-does--why-we-need-it-1">What this PR does / why we need it:</h4>
+<p><code>DecreaseTargetSize</code> in the Civo provider only checked the minimum size and then sent <code>count = target + delta</code> to the Civo API. The <code>DecreaseTargetSize</code> contract says it must not delete existing n…</p>
+<p>🔗 <a href="https://github.com/kubernetes/autoscaler/pull/10864">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-13</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kubernetesk8sio10326-allow-community-sres-readonly-access-to-argocd">kubernetes/k8s.io#10326: allow community SREs readonly access to argocd</h3>
+<p>The groups were created in <a href="https://github.com/kubernetes/org/pull/6900">https://github.com/kubernetes/org/pull/6900</a></p>
+<p>ArgoCD granted the default read-only role to all the users in the extras.yaml file, but I turned that off, and users need to be granted permissions explicitly via github teams.</p>
+<p>🔗 <a href="https://github.com/kubernetes/k8s.io/pull/10326">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-13</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kubernetescloud-provider-aws1549-tagging-controller-panics-when-a-node-delete-arrives-as-a-tombstone">kubernetes/cloud-provider-aws#1549: Tagging controller panics when a Node delete arrives as a tombstone</h3>
+<p><strong>What happened</strong>:
+The tagging controller registers this <code>DeleteFunc</code> on the Node informer (<code>pkg/controllers/tagging/tagging_controller.go</code>):</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="go"><code><span class="line"><span style="color:#E1E4E8">DeleteFunc: </span><span style="color:#F97583">func</span><span style="color:#E1E4E8">(</span><span style="color:#FFAB70">obj</span><span style="color:#F97583"> interface</span><span style="color:#E1E4E8">{}) {</span></span>
+<span class="line"><span style="color:#E1E4E8">	node </span><span style="color:#F97583">:=</span><span style="color:#E1E4E8"> obj.(</span><span style="color:#F97583">*</span><span style="color:#B392F0">v1</span><span style="color:#E1E4E8">.</span><span style="color:#B392F0">Node</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">	tc.</span><span style="color:#B392F0">enqueueNode</span><span style="color:#E1E4E8">(node, deleteTag)</span></span>
+<span class="line"><span style="color:#E1E4E8">},</span></span></code></pre>
+<p>When the informer misses a Node delete, for exampl…</p>
+<p>🔗 <a href="https://github.com/kubernetes/cloud-provider-aws/issues/1549">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-13</li>
+<li>Comments: 1</li>
+<li>State: open</li>
+</ul>
+<h3 id="kubernetescloud-provider-aws1550-tagging-handle-node-tombstones-in-the-delete-handler">kubernetes/cloud-provider-aws#1550: tagging: handle node tombstones in the delete handler</h3>
+<p><strong>What type of PR is this?</strong></p>
+<p>/kind bug</p>
+<p><strong>What this PR does / why we need it</strong>:
+The tagging controller’s Node <code>DeleteFunc</code> converted the informer object to <code>*v1.Node</code> without a check. When the informer misses a delete and finds it on the next relist, it passes a <code>cache.DeletedFinalStateUnknown</code> tom…</p>
+<p>🔗 <a href="https://github.com/kubernetes/cloud-provider-aws/pull/1550">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-13</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kubernetesperf-tests4661-builddeps-bump-k8sioclient-go-from-0373-to-0374-in-util-imageswatch-list">kubernetes/perf-tests#4661: build(deps): bump k8s.io/client-go from 0.37.3 to 0.37.4 in /util-images/watch-list</h3>
+<p>Bumps <a href="https://github.com/kubernetes/client-go">k8s.io/client-go</a> from 0.37.3 to 0.37.4.</p>
+<details>
+<summary>Commits</summary>
+<ul>
+<li><a href="https://github.com/kubernetes/client-go/commit/99bc7961d2f5e9148d3aa5d2c337fd86ca3e9bf8"><code>99bc796</code></a> Update dependencies to v0.37.4 tag</li>
+
+<p>🔗 <a href="https://github.com/kubernetes/perf-tests/pull/4661">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-14</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kubernetesperf-tests4654-builddeps-bump-k8siokubernetes-from-1373-to-1374-in-benchmark">kubernetes/perf-tests#4654: build(deps): bump k8s.io/kubernetes from 1.37.3 to 1.37.4 in /benchmark</h3>
+<p>Bumps <a href="https://github.com/kubernetes/kubernetes">k8s.io/kubernetes</a> from 1.37.3 to 1.37.4.</p>
+<details>
+<summary>Release notes</summary>
+<p><em>Sourced from <a href="https://github.com/kubernetes/kubernetes/releases">k8s.io/kubernetes's releases</a>.</em></p>
+<blockquote>
+<h2>v1.37.4</h2>
+<p>See 
+</p><p>🔗 <a href="https://github.com/kubernetes/perf-tests/pull/4654">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-14</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kubernetesperf-tests4651-builddeps-bump-k8siokubernetes-from-1373-to-1374-in-dnsjsonify">kubernetes/perf-tests#4651: build(deps): bump k8s.io/kubernetes from 1.37.3 to 1.37.4 in /dns/jsonify</h3>
+<p>Bumps <a href="https://github.com/kubernetes/kubernetes">k8s.io/kubernetes</a> from 1.37.3 to 1.37.4.</p>
+<details>
+<summary>Release notes</summary>
+<p><em>Sourced from <a href="https://github.com/kubernetes/kubernetes/releases">k8s.io/kubernetes's releases</a>.</em></p>
+<blockquote>
+<h2>v1.37.4</h2>
+<p>See 
+</p><p>🔗 <a href="https://github.com/kubernetes/perf-tests/pull/4651">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-14</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kubernetesperf-tests4647-builddeps-bump-k8sioclient-go-from-0373-to-0374-in-util-imagesprobes">kubernetes/perf-tests#4647: build(deps): bump k8s.io/client-go from 0.37.3 to 0.37.4 in /util-images/probes</h3>
+<p>Bumps <a href="https://github.com/kubernetes/client-go">k8s.io/client-go</a> from 0.37.3 to 0.37.4.</p>
+<details>
+<summary>Commits</summary>
+<ul>
+<li><a href="https://github.com/kubernetes/client-go/commit/99bc7961d2f5e9148d3aa5d2c337fd86ca3e9bf8"><code>99bc796</code></a> Update dependencies to v0.37.4 tag</li>
+
+<p>🔗 <a href="https://github.com/kubernetes/perf-tests/pull/4647">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-14</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="containerdoverlaybd-development-build">containerd/overlaybd: Development Build</h3>
+<h2 id="commits">Commits</h2>
+<ul>
+<li>parallelize appends, serialize resize and restack against in-flight writes (#481) <a href="https://github.com/containerd/overlaybd/pull/481">#481</a> (<a href="https://github.com/containerd/overlaybd/commit/bbcc2b3cda59438976984d54b850a619211ed990">Zhaoxiang Huang</a>)</li>
+</ul>
+<p>🔗 <a href="https://github.com/containerd/overlaybd/releases/tag/latest">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Version: latest</li>
+<li>Published: 2026-12-14</li>
+<li>Prerelease: Yes</li>
+</ul>
+<hr>
+<p><em>This content was automatically collected on 2026-12-14 12:23:39</em></p></ul></details></blockquote></details></blockquote></details></ul></details> </div> <footer class="post-footer" data-astro-cid-z5xrqrku> <nav class="post-nav" data-astro-cid-z5xrqrku> <a href="/en/posts" class="back-link" data-astro-cid-z5xrqrku>← Back to Posts</a> </nav> </footer> </article>  </main> <footer data-astro-cid-sz7xmlte> <div class="footer-content" data-astro-cid-sz7xmlte> <p class="copyright" data-astro-cid-sz7xmlte> © 2026 Upstream Lens. All rights reserved. </p> <p class="disclaimer-note" data-astro-cid-sz7xmlte> This site is not affiliated with any specific foundation, organization, or project. </p> <nav class="footer-nav" data-astro-cid-sz7xmlte> <a href="/en/disclaimer" data-astro-cid-sz7xmlte>Disclaimer</a> <span class="separator" data-astro-cid-sz7xmlte>•</span> <a href="/en/author" data-astro-cid-sz7xmlte>Author</a> <span class="separator" data-astro-cid-sz7xmlte>•</span> <a href="https://github.com/kkomazaw/upstreamlens.io" target="_blank" rel="noopener noreferrer" data-astro-cid-sz7xmlte>GitHub</a> </nav> </div> </footer>  </div> </body></html> 

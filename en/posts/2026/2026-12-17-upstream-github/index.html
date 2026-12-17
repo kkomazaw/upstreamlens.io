@@ -1,0 +1,796 @@
+<!DOCTYPE html><html lang="ja"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="CNCF upstream activity from github"><title>Upstream Github - 2026-12-17 | Upstream Lens</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"><style>.post[data-astro-cid-z5xrqrku]{max-width:100%}.post-header[data-astro-cid-z5xrqrku]{margin-bottom:3rem;padding-bottom:2rem;border-bottom:2px solid var(--border-color)}.post-header[data-astro-cid-z5xrqrku] h1[data-astro-cid-z5xrqrku]{margin:0 0 1rem}.post-meta[data-astro-cid-z5xrqrku]{display:flex;gap:1rem;align-items:center;font-size:.875rem;color:var(--text-secondary);margin-bottom:1rem}.category[data-astro-cid-z5xrqrku]{background-color:var(--code-bg);padding:.25rem .75rem;border-radius:3px;font-weight:600;color:var(--text-color)}.tags[data-astro-cid-z5xrqrku]{display:flex;flex-wrap:wrap;gap:.5rem}.tag[data-astro-cid-z5xrqrku]{background-color:var(--border-color);color:var(--text-color);padding:.25rem .75rem;border-radius:3px;font-size:.875rem}.post-content[data-astro-cid-z5xrqrku]{margin:3rem 0;line-height:1.8}.post-content[data-astro-cid-z5xrqrku] h2{margin-top:3rem}.post-content[data-astro-cid-z5xrqrku] h3{margin-top:2rem}.post-content[data-astro-cid-z5xrqrku] img{max-width:100%;height:auto;border-radius:4px;margin:2rem 0}.post-content[data-astro-cid-z5xrqrku] blockquote{border-left:4px solid var(--accent-color);padding-left:1.5rem;margin:2rem 0;color:var(--text-secondary);font-style:italic}.post-footer[data-astro-cid-z5xrqrku]{margin-top:4rem;padding-top:2rem;border-top:1px solid var(--border-color)}.post-nav[data-astro-cid-z5xrqrku]{text-align:center}.back-link[data-astro-cid-z5xrqrku]{color:var(--link-color);text-decoration:none;font-weight:600}.back-link[data-astro-cid-z5xrqrku]:hover{color:var(--link-hover);text-decoration:underline}@media(max-width:768px){.post-header[data-astro-cid-z5xrqrku]{margin-bottom:2rem;padding-bottom:1.5rem}.post-header[data-astro-cid-z5xrqrku] h1[data-astro-cid-z5xrqrku]{font-size:1.75rem;line-height:1.3}.post-meta[data-astro-cid-z5xrqrku]{flex-direction:column;align-items:flex-start;gap:.5rem}.post-content[data-astro-cid-z5xrqrku]{margin:2rem 0}.post-content[data-astro-cid-z5xrqrku] h2{margin-top:2rem}.post-content[data-astro-cid-z5xrqrku] h3{margin-top:1.5rem}.post-content[data-astro-cid-z5xrqrku] blockquote{padding-left:1rem;margin:1.5rem 0;font-size:.95rem}.post-content[data-astro-cid-z5xrqrku] pre{margin:1.5rem -1.25rem;border-radius:0;font-size:.875rem}.post-footer[data-astro-cid-z5xrqrku]{margin-top:3rem}.tags[data-astro-cid-z5xrqrku]{gap:.375rem}.tag[data-astro-cid-z5xrqrku]{font-size:.8125rem;padding:.2rem .625rem}}@media(max-width:480px){.post-header[data-astro-cid-z5xrqrku] h1[data-astro-cid-z5xrqrku]{font-size:1.5rem}.post-content[data-astro-cid-z5xrqrku] pre{font-size:.8125rem}}
+</style>
+<link rel="stylesheet" href="/_astro/about.Mt-9HUYb.css"></head> <body> <div class="container"> <header data-astro-cid-3ef6ksr2> <div class="header-top" data-astro-cid-3ef6ksr2> <div class="header-content" data-astro-cid-3ef6ksr2> <div class="site-title" data-astro-cid-3ef6ksr2> <a href="/en/" data-astro-cid-3ef6ksr2>Upstream Lens</a> </div> <p class="tagline" data-astro-cid-3ef6ksr2>Seeing decisions before code is written</p> </div> <div class="language-switcher" data-astro-cid-a2mxz4y6> <a href="/posts/2026/2026-12-17-upstream-github/" class="lang-link" data-astro-cid-a2mxz4y6> 日本語 </a><a href="/en/posts/2026/2026-12-17-upstream-github/" class="lang-link active" aria-current="page" data-astro-cid-a2mxz4y6> English </a> </div>  </div> <nav data-astro-cid-pux6a34n> <button class="mobile-menu-toggle" aria-label="メニュー" id="mobile-menu-toggle" data-astro-cid-pux6a34n> <span class="hamburger" data-astro-cid-pux6a34n></span> </button> <ul id="nav-menu" data-astro-cid-pux6a34n> <li data-astro-cid-pux6a34n> <a href="/en/" class="nav-link" data-astro-cid-pux6a34n> Home </a> </li><li data-astro-cid-pux6a34n> <a href="/en/philosophy" class="nav-link" data-astro-cid-pux6a34n> Philosophy </a> </li><li data-astro-cid-pux6a34n> <a href="/en/posts" class="nav-link active" aria-current="page" data-astro-cid-pux6a34n> Posts </a> </li><li data-astro-cid-pux6a34n> <a href="/en/stories" class="nav-link" data-astro-cid-pux6a34n> Stories </a> </li><li data-astro-cid-pux6a34n> <a href="/en/about" class="nav-link" data-astro-cid-pux6a34n> About </a> </li> </ul> </nav> <script type="module">const e=document.getElementById("mobile-menu-toggle"),n=document.getElementById("nav-menu");e&&n&&(e.addEventListener("click",()=>{const t=n.classList.toggle("open");e.classList.toggle("open"),e.setAttribute("aria-expanded",t.toString())}),n.querySelectorAll("a").forEach(t=>{t.addEventListener("click",()=>{n.classList.remove("open"),e.classList.remove("open"),e.setAttribute("aria-expanded","false")})}),document.addEventListener("click",t=>{!e.contains(t.target)&&!n.contains(t.target)&&(n.classList.remove("open"),e.classList.remove("open"),e.setAttribute("aria-expanded","false"))}));</script>  </header>  <main>  <article class="post" data-astro-cid-z5xrqrku> <header class="post-header" data-astro-cid-z5xrqrku> <h1 data-astro-cid-z5xrqrku>Upstream Github - 2026-12-17</h1> <div class="post-meta" data-astro-cid-z5xrqrku> <time datetime="2026-12-17T00:00:00.000Z" data-astro-cid-z5xrqrku> December 17, 2026 </time> <span class="category" data-astro-cid-z5xrqrku>Notes</span> </div> <div class="tags" data-astro-cid-z5xrqrku> <span class="tag" data-astro-cid-z5xrqrku>upstream</span><span class="tag" data-astro-cid-z5xrqrku>CNCF</span><span class="tag" data-astro-cid-z5xrqrku>kubernetes</span><span class="tag" data-astro-cid-z5xrqrku>release</span><span class="tag" data-astro-cid-z5xrqrku>issue</span><span class="tag" data-astro-cid-z5xrqrku>kind/bug</span><span class="tag" data-astro-cid-z5xrqrku>sig/api-machinery</span><span class="tag" data-astro-cid-z5xrqrku>needs-triage</span><span class="tag" data-astro-cid-z5xrqrku>pr</span><span class="tag" data-astro-cid-z5xrqrku>kind/cleanup</span><span class="tag" data-astro-cid-z5xrqrku>sig/autoscaling</span><span class="tag" data-astro-cid-z5xrqrku>size/L</span><span class="tag" data-astro-cid-z5xrqrku>release-note-none</span><span class="tag" data-astro-cid-z5xrqrku>sig/apps</span><span class="tag" data-astro-cid-z5xrqrku>cncf-cla: no</span><span class="tag" data-astro-cid-z5xrqrku>needs-ok-to-test</span><span class="tag" data-astro-cid-z5xrqrku>needs-priority</span><span class="tag" data-astro-cid-z5xrqrku>area/test</span><span class="tag" data-astro-cid-z5xrqrku>release-note</span><span class="tag" data-astro-cid-z5xrqrku>size/M</span><span class="tag" data-astro-cid-z5xrqrku>sig/auth</span><span class="tag" data-astro-cid-z5xrqrku>cncf-cla: yes</span><span class="tag" data-astro-cid-z5xrqrku>sig/testing</span><span class="tag" data-astro-cid-z5xrqrku>sig/node</span><span class="tag" data-astro-cid-z5xrqrku>area/kubelet</span><span class="tag" data-astro-cid-z5xrqrku>kind/flake</span><span class="tag" data-astro-cid-z5xrqrku>do-not-merge/cherry-pick-not-approved</span><span class="tag" data-astro-cid-z5xrqrku>area/apiserver</span><span class="tag" data-astro-cid-z5xrqrku>size/XXL</span><span class="tag" data-astro-cid-z5xrqrku>kind/feature</span><span class="tag" data-astro-cid-z5xrqrku>approved</span><span class="tag" data-astro-cid-z5xrqrku>area/code-generation</span><span class="tag" data-astro-cid-z5xrqrku>area/kubectl</span><span class="tag" data-astro-cid-z5xrqrku>sig/cli</span><span class="tag" data-astro-cid-z5xrqrku>size/S</span><span class="tag" data-astro-cid-z5xrqrku>sig/instrumentation</span><span class="tag" data-astro-cid-z5xrqrku>sig/architecture</span><span class="tag" data-astro-cid-z5xrqrku>do-not-merge/work-in-progress</span><span class="tag" data-astro-cid-z5xrqrku>area/dependency</span><span class="tag" data-astro-cid-z5xrqrku>sig/scheduling</span><span class="tag" data-astro-cid-z5xrqrku>area/cloudprovider</span><span class="tag" data-astro-cid-z5xrqrku>area/custom-resources</span><span class="tag" data-astro-cid-z5xrqrku>sig/cloud-provider</span><span class="tag" data-astro-cid-z5xrqrku>wg/device-management</span><span class="tag" data-astro-cid-z5xrqrku>kind/regression</span><span class="tag" data-astro-cid-z5xrqrku>kind/security</span><span class="tag" data-astro-cid-z5xrqrku>co/iso</span><span class="tag" data-astro-cid-z5xrqrku>minikube</span><span class="tag" data-astro-cid-z5xrqrku>ok-to-test</span><span class="tag" data-astro-cid-z5xrqrku>lgtm</span><span class="tag" data-astro-cid-z5xrqrku>area/testgrid</span><span class="tag" data-astro-cid-z5xrqrku>do-not-merge/hold</span><span class="tag" data-astro-cid-z5xrqrku>area/jobs</span><span class="tag" data-astro-cid-z5xrqrku>area/config</span><span class="tag" data-astro-cid-z5xrqrku>test-infra</span><span class="tag" data-astro-cid-z5xrqrku>size/XS</span><span class="tag" data-astro-cid-z5xrqrku>sig/cluster-lifecycle</span><span class="tag" data-astro-cid-z5xrqrku>area/vertical-pod-autoscaler</span><span class="tag" data-astro-cid-z5xrqrku>autoscaler</span><span class="tag" data-astro-cid-z5xrqrku>area/cluster-autoscaler</span><span class="tag" data-astro-cid-z5xrqrku>area/provider/cluster-api</span><span class="tag" data-astro-cid-z5xrqrku>triage/accepted</span><span class="tag" data-astro-cid-z5xrqrku>area/provider/gce</span><span class="tag" data-astro-cid-z5xrqrku>enhancements</span><span class="tag" data-astro-cid-z5xrqrku>website</span><span class="tag" data-astro-cid-z5xrqrku>language/ko</span><span class="tag" data-astro-cid-z5xrqrku>area/localization</span><span class="tag" data-astro-cid-z5xrqrku>priority/backlog</span><span class="tag" data-astro-cid-z5xrqrku>language/en</span><span class="tag" data-astro-cid-z5xrqrku>triage/duplicate</span><span class="tag" data-astro-cid-z5xrqrku>sig/docs</span><span class="tag" data-astro-cid-z5xrqrku>area/blog</span><span class="tag" data-astro-cid-z5xrqrku>sig/contributor-experience</span><span class="tag" data-astro-cid-z5xrqrku>sig/release</span><span class="tag" data-astro-cid-z5xrqrku>area/community-management</span><span class="tag" data-astro-cid-z5xrqrku>area/slack-management</span><span class="tag" data-astro-cid-z5xrqrku>community</span><span class="tag" data-astro-cid-z5xrqrku>priority/important-soon</span><span class="tag" data-astro-cid-z5xrqrku>kind/documentation</span><span class="tag" data-astro-cid-z5xrqrku>area/release-team</span><span class="tag" data-astro-cid-z5xrqrku>sig-release</span><span class="tag" data-astro-cid-z5xrqrku>needs-kind</span><span class="tag" data-astro-cid-z5xrqrku>area/release-eng</span><span class="tag" data-astro-cid-z5xrqrku>node-problem-detector</span><span class="tag" data-astro-cid-z5xrqrku>containerd</span><span class="tag" data-astro-cid-z5xrqrku>overlaybd</span> </div> </header> <div class="post-content" data-astro-cid-z5xrqrku> <h2 id="overview">Overview</h2>
+<p>This is an automated collection of upstream activity from github.</p>
+<h2 id="-high-priority-updates">🔥 High Priority Updates</h2>
+<h3 id="kubernetestest-infra38481-sync-the-committee-security-response-alias-with-current-src-members">kubernetes/test-infra#38481: Sync the committee-security-response alias with current SRC members</h3>
+<p>🔗 <a href="https://github.com/kubernetes/test-infra/pull/38481">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-16</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kubernetesautoscaler10908-cluster-autoscaler-release-134-fixclusterapi-cache-kind-version-discovery-across-loop-iterations">kubernetes/autoscaler#10908: [cluster-autoscaler-release-1.34] fix(clusterapi): cache kind version discovery across loop iterations</h3>
+<h4 id="what-type-of-pr-is-this">What type of PR is this?</h4>
+<!--
+Add one of the following kinds:
+/kind bug
+/kind dependency
+/kind cleanup
+/kind documentation
+/kind feature
+
+Optionally add one or more of the following kinds if applicable:
+/kind api-change
+/kind deprecation
+/kind failing-test
+/kind flake
+/kind regression
+-->
+<p>/ki…</p>
+<p>🔗 <a href="https://github.com/kubernetes/autoscaler/pull/10908">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-16</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kubernetesautoscaler10907-cluster-autoscaler-release-136-fixclusterapi-cache-kind-version-discovery-across-loop-iterations">kubernetes/autoscaler#10907: [cluster-autoscaler-release-1.36] fix(clusterapi): cache kind version discovery across loop iterations</h3>
+<h4 id="what-type-of-pr-is-this-1">What type of PR is this?</h4>
+<!--
+Add one of the following kinds:
+/kind bug
+/kind dependency
+/kind cleanup
+/kind documentation
+/kind feature
+
+Optionally add one or more of the following kinds if applicable:
+/kind api-change
+/kind deprecation
+/kind failing-test
+/kind flake
+/kind regression
+-->
+<p>/ki…</p>
+<p>🔗 <a href="https://github.com/kubernetes/autoscaler/pull/10907">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-16</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kubernetesautoscaler10906-cluster-autoscaler-release-135-fixclusterapi-cache-kind-version-discovery-across-loop-iterations">kubernetes/autoscaler#10906: [cluster-autoscaler-release-1.35] fix(clusterapi): cache kind version discovery across loop iterations</h3>
+<h4 id="what-type-of-pr-is-this-2">What type of PR is this?</h4>
+<!--
+Add one of the following kinds:
+/kind bug
+/kind dependency
+/kind cleanup
+/kind documentation
+/kind feature
+
+Optionally add one or more of the following kinds if applicable:
+/kind api-change
+/kind deprecation
+/kind failing-test
+/kind flake
+/kind regression
+-->
+<p>/ki…</p>
+<p>🔗 <a href="https://github.com/kubernetes/autoscaler/pull/10906">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-16</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kubernetesenhancements6586-sync-the-committee-security-response-alias-with-current-src-members">kubernetes/enhancements#6586: Sync the committee-security-response alias with current SRC members</h3>
+<p>🔗 <a href="https://github.com/kubernetes/enhancements/pull/6586">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-16</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteswebsite61178-sync-the-committee-security-response-alias-with-current-src-members">kubernetes/website#61178: Sync the committee-security-response alias with current SRC members</h3>
+<p>/kind cleanup</p>
+<p>🔗 <a href="https://github.com/kubernetes/website/pull/61178">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-16</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kubernetescommunity9301-update-src-members-in-the-security-rel-team-slack-usergroup">kubernetes/community#9301: Update SRC members in the security-rel-team Slack usergroup</h3>
+<p>🔗 <a href="https://github.com/kubernetes/community/pull/9301">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-16</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h2 id="updates">Updates</h2>
+<h3 id="kuberneteskubernetes-v1380">kubernetes/kubernetes: v1.38.0</h3>
+<p>See <a href="https://groups.google.com/forum/#!forum/kubernetes-announce">kubernetes-announce@</a>. Additional binary downloads are linked in the <a href="https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.38.md">CHANGELOG</a>.</p>
+<p>See the <a href="https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.38.md">CHANGELOG</a> for more details.</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Version: v1.38.0</li>
+<li>Published: 2026-12-16</li>
+<li>Prerelease: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145012-client-go-object-re-creation-can-result-in-an-update-event-rather-than-deletecreate">kubernetes/kubernetes#145012: Client-Go: Object re-creation can result in an Update event rather than Delete/Create</h3>
+<h3 id="what-happened">What happened?</h3>
+<p>If an object gets re-created while while an informer is disconnected and the informer does a relist after the connectivity is back, a Delete+Create of an object may surface as an Update event in client-go. There are code comments that indicate this is by design: <a href="https://github.co">https://github.co</a>…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/issues/145012">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-16</li>
+<li>Comments: 2</li>
+<li>State: open</li>
+</ul>
+<h3 id="kuberneteskubernetes145032-podautoscalermonitor-add-behavioral-tests-for-beta-hpa-controller-metrics">kubernetes/kubernetes#145032: podautoscaler/monitor: add behavioral tests for BETA HPA controller metrics</h3>
+<p><strong>What type of PR is this?</strong></p>
+<p>/kind cleanup
+/sig autoscaling</p>
+<p><strong>What this PR does / why we need it</strong>:</p>
+<p>Adds behavioral tests for the four BETA metrics in <code>pkg/controller/podautoscaler/monitor</code>, which had no test coverage:</p>
+<ul>
+<li><code>horizontal_pod_autoscaler_controller_reconciliations_total</code></li>
+<li>`horizontal_…</li>
+</ul>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145032">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-17</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145031-pkgfeatures-remove-ga-feature-gate-externalserviceaccounttokensigner">kubernetes/kubernetes#145031: pkg/features: remove GA feature gate ExternalServiceAccountTokenSigner</h3>
+<p><strong>What this does</strong></p>
+<p>Removes the <code>ExternalServiceAccountTokenSigner</code> feature gate.</p>
+<p><strong>Why now</strong></p>
+<p>The gate went GA and was locked to its default in 1.36 (#136118), so under the three-release emulation window 1.39 is the first cycle in which it can be removed. Master is on 1.39.</p>
+<p><strong>What changed</strong></p>
+<p>With…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145031">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-17</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145030-pkgfeatures-remove-ga-feature-gate-kubeletcgroupdriverfromcri">kubernetes/kubernetes#145030: pkg/features: remove GA feature gate KubeletCgroupDriverFromCRI</h3>
+<p><strong>What this does</strong></p>
+<p>Removes the <code>KubeletCgroupDriverFromCRI</code> feature gate.</p>
+<p><strong>Why now</strong></p>
+<p>The gate went GA and was locked to its default in 1.34, so it became removable in 1.37 under the three-release emulation window. Master is on 1.39, so it is two cycles overdue — the spec comment in `kube_feature…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145030">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-17</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145029-kubelet-defer-actuated_pods_state-checkpoint-writes-to-flush">kubernetes/kubernetes#145029: kubelet: defer actuated_pods_state checkpoint writes to Flush</h3>
+<h4 id="what-type-of-pr-is-this-3">What type of PR is this?</h4>
+<p>/kind bug
+/sig node</p>
+<h4 id="what-this-pr-does--why-we-need-it">What this PR does / why we need it:</h4>
+<p>Separates in-memory updates to <code>actuated_pods_state</code> from disk checkpoint persistence and flushes accumulated updates once at the end of <code>SyncPod</code> (as well as after batched volume cleanups), reducing `actua…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145029">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-17</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145028-automated-cherry-pick-of-144967-teste2e-increase-cpu-limits-in-pod-resize-tests-to-avoid-exec-throt">kubernetes/kubernetes#145028: Automated cherry pick of #144967: test/e2e: increase CPU limits in pod resize tests to avoid exec throt…</h3>
+<p>Cherry pick of #144967 on release-1.37.</p>
+<p>#144967: test/e2e: increase CPU limits in pod resize tests to avoid exec throt…</p>
+<p>For details on the cherry pick process, see the <a href="https://git.k8s.io/community/contributors/devel/sig-release/cherry-picks.md">cherry pick requests</a> page.</p>
+<h4 id="what-type-of-pr-is">What type of PR is…</h4>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145028">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-17</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145027-automated-cherry-pick-of-144967-teste2e-increase-cpu-limits-in-pod-resize-tests-to-avoid-exec-throt">kubernetes/kubernetes#145027: Automated cherry pick of #144967: test/e2e: increase CPU limits in pod resize tests to avoid exec throt…</h3>
+<p>Cherry pick of #144967 on release-1.38.</p>
+<p>#144967: test/e2e: increase CPU limits in pod resize tests to avoid exec throt…</p>
+<p>For details on the cherry pick process, see the <a href="https://git.k8s.io/community/contributors/devel/sig-release/cherry-picks.md">cherry pick requests</a> page.</p>
+<h4 id="what-type-of-pr-is-1">What type of PR is…</h4>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145027">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-17</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145026-declarative-apis-add-declarative-in-use-detection-generator">kubernetes/kubernetes#145026: Declarative APIs: Add declarative in-use detection generator</h3>
+<h4 id="what-type-of-pr-is-this-4">What type of PR is this?</h4>
+<p>/kind feature</p>
+<p>This is part of a series of PRs to add in-use detection:</p>
+<ul>
+<li><a href="https://github.com/kubernetes/kubernetes/pull/144974">Register functions to scheme</a></li>
+<li><a href="https://github.com/kubernetes/kubernetes/pull/145014">Wire in-use detection into declarative validation</a>
+…</li>
+</ul>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145026">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-17</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145025-automated-cherry-pick-of-144833-kubectl-restore-only-the-pod-template-on-rollout-undo">kubernetes/kubernetes#145025: Automated cherry pick of #144833: kubectl: restore only the pod template on rollout undo</h3>
+<p>Cherry pick of #144833 on release-1.35.</p>
+<p>#144833: kubectl: restore only the pod template on rollout undo</p>
+<p>For details on the cherry pick process, see the <a href="https://git.k8s.io/community/contributors/devel/sig-release/cherry-picks.md">cherry pick requests</a> page.</p>
+<h4 id="what-type-of-pr-is-this-5">What type of PR is this?</h4>
+<p>/kind bug…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145025">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-17</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145024-automated-cherry-pick-of-144833-kubectl-restore-only-the-pod-template-on-rollout-undo">kubernetes/kubernetes#145024: Automated cherry pick of #144833: kubectl: restore only the pod template on rollout undo</h3>
+<p>Cherry pick of #144833 on release-1.36.</p>
+<p>#144833: kubectl: restore only the pod template on rollout undo</p>
+<p>For details on the cherry pick process, see the <a href="https://git.k8s.io/community/contributors/devel/sig-release/cherry-picks.md">cherry pick requests</a> page.</p>
+<h4 id="what-type-of-pr-is-this-6">What type of PR is this?</h4>
+<p>/kind bug…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145024">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-17</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145023-automated-cherry-pick-of-144833-kubectl-restore-only-the-pod-template-on-rollout-undo">kubernetes/kubernetes#145023: Automated cherry pick of #144833: kubectl: restore only the pod template on rollout undo</h3>
+<p>Cherry pick of #144833 on release-1.37.</p>
+<p>#144833: kubectl: restore only the pod template on rollout undo</p>
+<p>For details on the cherry pick process, see the <a href="https://git.k8s.io/community/contributors/devel/sig-release/cherry-picks.md">cherry pick requests</a> page.</p>
+<h4 id="what-type-of-pr-is-this-7">What type of PR is this?</h4>
+<p>/kind bug…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145023">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-17</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145022-automated-cherry-pick-of-144833-kubectl-restore-only-the-pod-template-on-rollout-undo">kubernetes/kubernetes#145022: Automated cherry pick of #144833: kubectl: restore only the pod template on rollout undo</h3>
+<p>Cherry pick of #144833 on release-1.38.</p>
+<p>#144833: kubectl: restore only the pod template on rollout undo</p>
+<p>For details on the cherry pick process, see the <a href="https://git.k8s.io/community/contributors/devel/sig-release/cherry-picks.md">cherry pick requests</a> page.</p>
+<h4 id="what-type-of-pr-is-this-8">What type of PR is this?</h4>
+<p>/kind bug…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145022">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-17</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145021-automated-cherry-pick-of-144122-podgc-add-uid-precondition-when-force-deleting-pods">kubernetes/kubernetes#145021: Automated cherry pick of #144122: podgc: add UID precondition when force deleting pods</h3>
+<p>Cherry pick of #144122 on release-1.35.</p>
+<p>#144122: podgc: add UID precondition when force deleting pods</p>
+<p>For details on the cherry pick process, see the <a href="https://git.k8s.io/community/contributors/devel/sig-release/cherry-picks.md">cherry pick requests</a> page.</p>
+<h4 id="what-type-of-pr-is-this-9">What type of PR is this?</h4>
+<p>/kind bug</p>
+<p>…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145021">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-17</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145020-automated-cherry-pick-of-144122-podgc-add-uid-precondition-when-force-deleting-pods">kubernetes/kubernetes#145020: Automated cherry pick of #144122: podgc: add UID precondition when force deleting pods</h3>
+<p>Cherry pick of #144122 on release-1.36.</p>
+<p>#144122: podgc: add UID precondition when force deleting pods</p>
+<p>For details on the cherry pick process, see the <a href="https://git.k8s.io/community/contributors/devel/sig-release/cherry-picks.md">cherry pick requests</a> page.</p>
+<h4 id="what-type-of-pr-is-this-10">What type of PR is this?</h4>
+<p>/kind bug</p>
+<p>…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145020">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-17</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145019-automated-cherry-pick-of-144122-podgc-add-uid-precondition-when-force-deleting-pods">kubernetes/kubernetes#145019: Automated cherry pick of #144122: podgc: add UID precondition when force deleting pods</h3>
+<p>Cherry pick of #144122 on release-1.37.</p>
+<p>#144122: podgc: add UID precondition when force deleting pods</p>
+<p>For details on the cherry pick process, see the <a href="https://git.k8s.io/community/contributors/devel/sig-release/cherry-picks.md">cherry pick requests</a> page.</p>
+<h4 id="what-type-of-pr-is-this-11">What type of PR is this?</h4>
+<p>/kind bug</p>
+<p>…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145019">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-17</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145018-automated-cherry-pick-of-144122-podgc-add-uid-precondition-when-force-deleting-pods">kubernetes/kubernetes#145018: Automated cherry pick of #144122: podgc: add UID precondition when force deleting pods</h3>
+<p>Cherry pick of #144122 on release-1.38.</p>
+<p>#144122: podgc: add UID precondition when force deleting pods</p>
+<p>For details on the cherry pick process, see the <a href="https://git.k8s.io/community/contributors/devel/sig-release/cherry-picks.md">cherry pick requests</a> page.</p>
+<h4 id="what-type-of-pr-is-this-12">What type of PR is this?</h4>
+<p>/kind bug</p>
+<p>…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145018">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-17</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145017-cleanup-test-e2e-instrumentation-prometheus-dependency">kubernetes/kubernetes#145017: Cleanup test e2e instrumentation prometheus dependency</h3>
+<h4 id="what-type-of-pr-is-this-13">What type of PR is this?</h4>
+<p>/kind cleanup</p>
+<h4 id="what-this-pr-does--why-we-need-it-1">What this PR does / why we need it:</h4>
+<p>Remove e2e instrumentation prometheus dependency</p>
+<h4 id="which-issues-this-pr-is-related-to">Which issue(s) this PR is related to:</h4>
+<p>Fixed #89267 (last PR)</p>
+<h4 id="special-notes-for-your-reviewer">Special notes for your reviewer:</h4>
+<p>Draft PR, once ready I will change the status.</p>
+<h4 id="do">Do…</h4>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145017">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-17</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: Yes</li>
+</ul>
+<h3 id="kuberneteskubernetes145016-bound-cel-cost-estimates-for-indexed-urlgetquery-results-and-bump-cel-go-to-v0335">kubernetes/kubernetes#145016: Bound CEL cost estimates for indexed url().getQuery() results and bump cel-go to v0.33.5</h3>
+<h4 id="what-type-of-pr-is-this-14">What type of PR is this?</h4>
+<p>/kind bug
+/sig api-machinery
+/area custom-resources
+/area apiserver</p>
+<h4 id="what-this-pr-does--why-we-need-it-2">What this PR does / why we need it:</h4>
+<p>CRD CEL validation rules that index or select twice into <code>url(...).getQuery()</code> (for example <code>url(self.val1).getQuery()['k'][0].matches('^[a-z]+$')</code>) currently…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145016">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-16</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145014-declarative-apis-wire-in-use-detection-into-declarative-validation">kubernetes/kubernetes#145014: Declarative APIs: Wire in-use detection into declarative validation</h3>
+<h4 id="what-type-of-pr-is-this-15">What type of PR is this?</h4>
+<p>/kind feature</p>
+<p>This is part of a series of PRs to add in-use detection:</p>
+<ul>
+<li><a href="https://github.com/kubernetes/kubernetes/pull/144974">Register functions to scheme</a></li>
+<li>Wire in-use detection into declarative validation (this PR)</li>
+<li>[Generate in-use detection functions](https:/…</li>
+</ul>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145014">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-16</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145013-apiservercacher-request-watch-progress-immediately-on-0-1-waiter-transition">kubernetes/kubernetes#145013: apiserver/cacher: request watch progress immediately on 0->1 waiter transition</h3>
+<h4 id="what-type-of-pr-is-this-16">What type of PR is this?</h4>
+<p>/kind bug</p>
+<h4 id="what-this-pr-does--why-we-need-it-3">What this PR does / why we need it:</h4>
+<p>Previously, <code>ConditionalProgressRequester.Run</code> armed a 100ms timer (<code>progressRequestPeriod</code>) both at startup and after every <code>requestWatchProgress</code> call. When a consistent read arrived, triggered a progress request, …</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145013">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-16</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145011-automated-cherry-pick-of-144055-on-136-kubelet-restore-http2-alpn-with-client-ca-reloading">kubernetes/kubernetes#145011: Automated cherry pick of #144055 on 1.36: kubelet: Restore HTTP/2 ALPN with client CA reloading</h3>
+<p>Cherry pick of #144055 on release-1.36.</p>
+<p>#144055: kubelet: Restore HTTP/2 ALPN with client CA reloading</p>
+<p>For details on the cherry pick process, see the <a href="https://git.k8s.io/community/contributors/devel/sig-release/cherry-picks.md">cherry pick requests</a> page.</p>
+<h4 id="what-type-of-pr-is-this-17">What type of PR is this?</h4>
+<p>/kind bug
+…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145011">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-16</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kubernetesminikube24273-default-iso-downloads-trust-mirror-provided-checksums">kubernetes/minikube#24273: Default ISO downloads trust mirror-provided checksums</h3>
+<!-- Title: Default ISO downloads trust mirror-provided checksums -->
+<h2 id="problem">Problem</h2>
+<p><code>download.ISO()</code> accepts URL strings and a <code>skipChecksum</code> flag, but no expected digest. For a default download, Minikube asks the same mirror for the ISO and its <code>.sha256</code> sidecar:
+<a href="https://github.com/kubernetes/miniku">https://github.com/kubernetes/miniku</a>…</p>
+<p>🔗 <a href="https://github.com/kubernetes/minikube/issues/24273">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-16</li>
+<li>Comments: 0</li>
+<li>State: open</li>
+</ul>
+<h3 id="kubernetesminikube24289-test-run-podman-env-coverage-with-cri-o">kubernetes/minikube#24289: test: Run podman-env coverage with CRI-O</h3>
+<p>#11295 added a GitHub Actions job for the Podman driver and a check that evaluating podman-env exposed the guest’s image store. The job selected the Podman driver without a runtime override, but the new check required a runtime named “podman”. The runtime helper returned “docker” for that job, so th…</p>
+<p>🔗 <a href="https://github.com/kubernetes/minikube/pull/24289">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-17</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: Yes</li>
+</ul>
+<h3 id="kubernetesminikube24283-bump-kubernetes-version-default-v1380-and-latest-v1380">kubernetes/minikube#24283: Bump Kubernetes version default: v1.38.0 and latest: v1.38.0</h3>
+<p>This PR was auto-generated by <code>make update-kubernetes-version</code> using <a href="https://github.com/kubernetes/minikube/tree/master/.github/workflows/update-k8s-versions.yml">update-k8s-versions.yml</a> CI Workflow.
+Please only merge if all the tests pass.</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span> M pkg/minikube/bootstrapper/bsutil/testdata/v1.38/c...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/minikube/pull/24283)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-16</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/test-infra#38483: Bump CAPV e2e tests after v1.18.0 release, Kubernetes v1.38.0</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>rif https://github.com/kubernetes-sigs/cluster-api-provider-vsphere/issues/4197</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/test-infra/pull/38483)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-16</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/test-infra#38482: add 1.38 release branch for sig-node</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Now that 1.38 is released, add a sig-node release branch for 1.38.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/test-infra/pull/38482)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-16</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/test-infra#38480: Bump CAPI e2e tests after Kubernetes v1.38.0 release</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>rif https://github.com/kubernetes-sigs/cluster-api/issues/14156</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/test-infra/pull/38480)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-16</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/autoscaler#10909: VPA: add the in-place resize timeout flags specified in AEP-4016</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Which component are you using?**:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>/area vertical-pod-autoscaler</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Is your feature request designed to solve a problem? If so describe the problem this feature should solve.**:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>AEP-4016 (updated in #7979) specifies two updater flags controlling when an in-place update is considered failed and th...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/autoscaler/issues/10909)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-16</span></span>
+<span class="line"><span>- Comments: 1</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/autoscaler#10899: clusterapi: backport #10441 (cache kind version discovery) to the 1.34 to 1.37 release branches</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#10441 fixes a slow main loop in the Cluster API provider. It merged to master on 2026-10-28, but none of the release branches from 1.34 to 1.37 has it, so no released version does. Could it be backported?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### Why we ask</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>We run v1.34.5 against Cluster API v1.13.8 (v1beta2 contract), with scale-fro...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/autoscaler/issues/10899)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-16</span></span>
+<span class="line"><span>- Comments: 3</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/autoscaler#10905: Add C4N machine family pricing to GCE provider</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What type of PR is this?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>/kind feature</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What this PR does / why we need it:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Adds pricing information for the Google Cloud C4N machine family to the GCE cloud provider in Cluster Autoscaler:</span></span>
+<span class="line"><span>- Adds predefined CPU, memory, and preemptible discount rates for the `c4n` machine family in `pre...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/autoscaler/pull/10905)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-16</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/website: snapshot-initial-v1.38: Release 1.38</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Release 1.38 initial snapshot</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/website/releases/tag/snapshot-initial-v1.38)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Version: snapshot-initial-v1.38</span></span>
+<span class="line"><span>- Published: 2026-12-16</span></span>
+<span class="line"><span>- Prerelease: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/website#61214: [ko] Translate content/en/docs/reference/kubectl/quick-reference.md into Korean</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**This is a Feature Request**</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**What would you like to be added**</span></span>
+<span class="line"><span>Translate content/en/docs/reference/kubectl/quick-reference.md into Korean</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Website link(en): https://kubernetes.io/docs/reference/kubectl/quick-reference/</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Why is this needed**</span></span>
+<span class="line"><span>This page is not translated yet.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Comments**</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>/area...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/website/issues/61214)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-17</span></span>
+<span class="line"><span>- Comments: 1</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/website#61121: Eight feature gate pages link to anchors that no longer exist</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**This is a Bug Report**</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Problem:**</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Eight feature gate pages link to anchors that no longer exist, so the links land at the top of the target page instead of the relevant section.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>| Feature gate | Broken link | Section now |</span></span>
+<span class="line"><span>|---|---|---|</span></span>
+<span class="line"><span>| AdvancedAuditing | `/docs/tasks/debug/debug-cluster/au...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/website/issues/61121)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-16</span></span>
+<span class="line"><span>- Comments: 2</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/website#61120: Kubernetes documentation search returns 403 Forbidden due to Netlify WAF false positive (Rule 932250)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Problem:**</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>The Kubernetes documentation search returns HTTP 403 Forbidden for certain legitimate search queries.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Steps to Reproduce:**</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>1. Navigate to https://kubernetes.io/</span></span>
+<span class="line"><span>2. Search for `env variables from secrets` or `env valueFrom`.</span></span>
+<span class="line"><span>3. Observe the HTTP 403 Forbidden response.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Single-keywo...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/website/issues/61120)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-16</span></span>
+<span class="line"><span>- Comments: 1</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/website#61177: Update the generated API reference pages for v1.38</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;!--</span></span>
+<span class="line"><span> Hello!</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span> PLEASE title the FIRST commit appropriately, so that if you squash all</span></span>
+<span class="line"><span> your commits into one, the combined commit message makes sense.</span></span>
+<span class="line"><span> For overall help on editing and submitting pull requests, visit:</span></span>
+<span class="line"><span>  https://kubernetes.io/docs/contribute/suggesting-improvements/</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span> Use the ...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/website/pull/61177)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-16</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/website#61176: Update the Kubernetes API reference for v1.38</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>&#x3C;!--</span></span>
+<span class="line"><span> Hello!</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span> PLEASE title the FIRST commit appropriately, so that if you squash all</span></span>
+<span class="line"><span> your commits into one, the combined commit message makes sense.</span></span>
+<span class="line"><span> For overall help on editing and submitting pull requests, visit:</span></span>
+<span class="line"><span>  https://kubernetes.io/docs/contribute/suggesting-improvements/</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span> Use the ...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/website/pull/61176)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-16</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/website#61137: [Feature Blog v1.38]: Publishes week 1 batch (Dec 17 - Dec 29 2026)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Publishes:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>- **Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta** on: **Thursday 17 December 2026**</span></span>
+<span class="line"><span>- **Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files** on: **Tuesday 29 December 2026**</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>This also removes the "Notes for reviewers (remove before publication)" comm...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/website/pull/61137)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-16</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/sig-release#3160: Assemble Kubernetes v1.39 Release Team 🚀</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Greetings!</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>It's time to assemble the team for the next release, Kubernetes v1.39. A big thank you to all in the v1.38 release team for your invaluable work in making sure another Kubernetes version was released.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>This is also the time to nominate your successor: take a look at the [Release Team Sel...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/sig-release/issues/3160)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-16</span></span>
+<span class="line"><span>- Comments: 0</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/sig-release#3161: SIG Release: Update leadership</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Part of https://github.com/kubernetes/sig-release/issues/3145.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>- Add @katcosgrove as SIG Release Chair</span></span>
+<span class="line"><span>- Remove @jeremyrickard as SIG Release Chair; he remains a Release Manager</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Nomination: https://groups.google.com/a/kubernetes.io/g/dev/c/xVemcagGgbU</span></span>
+<span class="line"><span>Leadership change: https://github.com/kubernet...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/sig-release/pull/3161)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-16</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/release#4674: Bump softprops/action-gh-release from 3.0.5 to 3.0.6 in the actions group</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Bumps the actions group with 1 update: [softprops/action-gh-release](https://github.com/softprops/action-gh-release).</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Updates `softprops/action-gh-release` from 3.0.5 to 3.0.6</span></span>
+<span class="line"><span>&#x3C;details></span></span>
+<span class="line"><span>&#x3C;summary>Release notes&#x3C;/summary></span></span>
+<span class="line"><span>&#x3C;p>&#x3C;em>Sourced from &#x3C;a href="https://github.com/softprops/action-gh-release/rele...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/release/pull/4674)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-17</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/node-problem-detector#1419: The Windows containerd monitor reads UTC timestamps as local time</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>With a five-minute lookback, NPD can skip a containerd error from 30 seconds ago and report one from 10 minutes ago.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>---</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>While testing #1416 on Windows Server 2025, I started NPD with `lookback` set to `5m` and a 30-second-old log entry. In UTC, my test server received a `CorruptContainerImageLaye...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/node-problem-detector/issues/1419)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-16</span></span>
+<span class="line"><span>- Comments: 0</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/node-problem-detector#1418: NPD reports 1,024 times the actual memory on Windows</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>NPD reported ~3 TiB of memory in use on a Windows node with 16 GiB.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>---</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>While testing NPD on Windows, I downloaded the [v1.37.0 Windows binary](https://github.com/kubernetes/node-problem-detector/releases/tag/v1.37.0) and ran it with the `windows-system-stats-monitor.json` that ships with it.</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Her...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/node-problem-detector/issues/1418)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-16</span></span>
+<span class="line"><span>- Comments: 0</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### containerd/overlaybd: Development Build</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>## Tests</span></span>
+<span class="line"><span>- **tar**: verify symlink resolution on ext4 [#494](https://github.com/containerd/overlaybd/pull/494) ([zhuangbowei.zbw](https://github.com/containerd/overlaybd/commit/d3790c5896a6dfb117264ce96daa73c491d324db))</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>## Chores</span></span>
+<span class="line"><span>- **deps**: bump the e2fsprogs pin [#494](https://github.com/containerd/overlaybd/pull/494) ([zhuangbowei.zbw](https://github.com/containerd/overlaybd/commit/e12a554351bc4e0c69f75b198f331f4181d2b8dc))</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>## Commits</span></span>
+<span class="line"><span>- Validate only the given service config path [#495](htt...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/containerd/overlaybd/releases/tag/latest)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Version: latest</span></span>
+<span class="line"><span>- Published: 2026-12-17</span></span>
+<span class="line"><span>- Prerelease: Yes</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>---</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>*This content was automatically collected on 2026-12-17 04:38:13*</span></span></code></pre> </div> <footer class="post-footer" data-astro-cid-z5xrqrku> <nav class="post-nav" data-astro-cid-z5xrqrku> <a href="/en/posts" class="back-link" data-astro-cid-z5xrqrku>← Back to Posts</a> </nav> </footer> </article>  </main> <footer data-astro-cid-sz7xmlte> <div class="footer-content" data-astro-cid-sz7xmlte> <p class="copyright" data-astro-cid-sz7xmlte> © 2026 Upstream Lens. All rights reserved. </p> <p class="disclaimer-note" data-astro-cid-sz7xmlte> This site is not affiliated with any specific foundation, organization, or project. </p> <nav class="footer-nav" data-astro-cid-sz7xmlte> <a href="/en/disclaimer" data-astro-cid-sz7xmlte>Disclaimer</a> <span class="separator" data-astro-cid-sz7xmlte>•</span> <a href="/en/author" data-astro-cid-sz7xmlte>Author</a> <span class="separator" data-astro-cid-sz7xmlte>•</span> <a href="https://github.com/kkomazaw/upstreamlens.io" target="_blank" rel="noopener noreferrer" data-astro-cid-sz7xmlte>GitHub</a> </nav> </div> </footer>  </div> </body></html> 

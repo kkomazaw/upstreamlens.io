@@ -1,0 +1,771 @@
+<!DOCTYPE html><html lang="ja"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="CNCF upstream activity from github"><title>Upstream Github - 2026-12-19 | Upstream Lens</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"><style>.post[data-astro-cid-z5xrqrku]{max-width:100%}.post-header[data-astro-cid-z5xrqrku]{margin-bottom:3rem;padding-bottom:2rem;border-bottom:2px solid var(--border-color)}.post-header[data-astro-cid-z5xrqrku] h1[data-astro-cid-z5xrqrku]{margin:0 0 1rem}.post-meta[data-astro-cid-z5xrqrku]{display:flex;gap:1rem;align-items:center;font-size:.875rem;color:var(--text-secondary);margin-bottom:1rem}.category[data-astro-cid-z5xrqrku]{background-color:var(--code-bg);padding:.25rem .75rem;border-radius:3px;font-weight:600;color:var(--text-color)}.tags[data-astro-cid-z5xrqrku]{display:flex;flex-wrap:wrap;gap:.5rem}.tag[data-astro-cid-z5xrqrku]{background-color:var(--border-color);color:var(--text-color);padding:.25rem .75rem;border-radius:3px;font-size:.875rem}.post-content[data-astro-cid-z5xrqrku]{margin:3rem 0;line-height:1.8}.post-content[data-astro-cid-z5xrqrku] h2{margin-top:3rem}.post-content[data-astro-cid-z5xrqrku] h3{margin-top:2rem}.post-content[data-astro-cid-z5xrqrku] img{max-width:100%;height:auto;border-radius:4px;margin:2rem 0}.post-content[data-astro-cid-z5xrqrku] blockquote{border-left:4px solid var(--accent-color);padding-left:1.5rem;margin:2rem 0;color:var(--text-secondary);font-style:italic}.post-footer[data-astro-cid-z5xrqrku]{margin-top:4rem;padding-top:2rem;border-top:1px solid var(--border-color)}.post-nav[data-astro-cid-z5xrqrku]{text-align:center}.back-link[data-astro-cid-z5xrqrku]{color:var(--link-color);text-decoration:none;font-weight:600}.back-link[data-astro-cid-z5xrqrku]:hover{color:var(--link-hover);text-decoration:underline}@media(max-width:768px){.post-header[data-astro-cid-z5xrqrku]{margin-bottom:2rem;padding-bottom:1.5rem}.post-header[data-astro-cid-z5xrqrku] h1[data-astro-cid-z5xrqrku]{font-size:1.75rem;line-height:1.3}.post-meta[data-astro-cid-z5xrqrku]{flex-direction:column;align-items:flex-start;gap:.5rem}.post-content[data-astro-cid-z5xrqrku]{margin:2rem 0}.post-content[data-astro-cid-z5xrqrku] h2{margin-top:2rem}.post-content[data-astro-cid-z5xrqrku] h3{margin-top:1.5rem}.post-content[data-astro-cid-z5xrqrku] blockquote{padding-left:1rem;margin:1.5rem 0;font-size:.95rem}.post-content[data-astro-cid-z5xrqrku] pre{margin:1.5rem -1.25rem;border-radius:0;font-size:.875rem}.post-footer[data-astro-cid-z5xrqrku]{margin-top:3rem}.tags[data-astro-cid-z5xrqrku]{gap:.375rem}.tag[data-astro-cid-z5xrqrku]{font-size:.8125rem;padding:.2rem .625rem}}@media(max-width:480px){.post-header[data-astro-cid-z5xrqrku] h1[data-astro-cid-z5xrqrku]{font-size:1.5rem}.post-content[data-astro-cid-z5xrqrku] pre{font-size:.8125rem}}
+</style>
+<link rel="stylesheet" href="/_astro/about.Mt-9HUYb.css"></head> <body> <div class="container"> <header data-astro-cid-3ef6ksr2> <div class="header-top" data-astro-cid-3ef6ksr2> <div class="header-content" data-astro-cid-3ef6ksr2> <div class="site-title" data-astro-cid-3ef6ksr2> <a href="/en/" data-astro-cid-3ef6ksr2>Upstream Lens</a> </div> <p class="tagline" data-astro-cid-3ef6ksr2>Seeing decisions before code is written</p> </div> <div class="language-switcher" data-astro-cid-a2mxz4y6> <a href="/posts/2026/2026-12-19-upstream-github/" class="lang-link" data-astro-cid-a2mxz4y6> 日本語 </a><a href="/en/posts/2026/2026-12-19-upstream-github/" class="lang-link active" aria-current="page" data-astro-cid-a2mxz4y6> English </a> </div>  </div> <nav data-astro-cid-pux6a34n> <button class="mobile-menu-toggle" aria-label="メニュー" id="mobile-menu-toggle" data-astro-cid-pux6a34n> <span class="hamburger" data-astro-cid-pux6a34n></span> </button> <ul id="nav-menu" data-astro-cid-pux6a34n> <li data-astro-cid-pux6a34n> <a href="/en/" class="nav-link" data-astro-cid-pux6a34n> Home </a> </li><li data-astro-cid-pux6a34n> <a href="/en/philosophy" class="nav-link" data-astro-cid-pux6a34n> Philosophy </a> </li><li data-astro-cid-pux6a34n> <a href="/en/posts" class="nav-link active" aria-current="page" data-astro-cid-pux6a34n> Posts </a> </li><li data-astro-cid-pux6a34n> <a href="/en/stories" class="nav-link" data-astro-cid-pux6a34n> Stories </a> </li><li data-astro-cid-pux6a34n> <a href="/en/about" class="nav-link" data-astro-cid-pux6a34n> About </a> </li> </ul> </nav> <script type="module">const e=document.getElementById("mobile-menu-toggle"),n=document.getElementById("nav-menu");e&&n&&(e.addEventListener("click",()=>{const t=n.classList.toggle("open");e.classList.toggle("open"),e.setAttribute("aria-expanded",t.toString())}),n.querySelectorAll("a").forEach(t=>{t.addEventListener("click",()=>{n.classList.remove("open"),e.classList.remove("open"),e.setAttribute("aria-expanded","false")})}),document.addEventListener("click",t=>{!e.contains(t.target)&&!n.contains(t.target)&&(n.classList.remove("open"),e.classList.remove("open"),e.setAttribute("aria-expanded","false"))}));</script>  </header>  <main>  <article class="post" data-astro-cid-z5xrqrku> <header class="post-header" data-astro-cid-z5xrqrku> <h1 data-astro-cid-z5xrqrku>Upstream Github - 2026-12-19</h1> <div class="post-meta" data-astro-cid-z5xrqrku> <time datetime="2026-12-19T00:00:00.000Z" data-astro-cid-z5xrqrku> December 19, 2026 </time> <span class="category" data-astro-cid-z5xrqrku>Notes</span> </div> <div class="tags" data-astro-cid-z5xrqrku> <span class="tag" data-astro-cid-z5xrqrku>upstream</span><span class="tag" data-astro-cid-z5xrqrku>CNCF</span><span class="tag" data-astro-cid-z5xrqrku>kubernetes</span><span class="tag" data-astro-cid-z5xrqrku>issue</span><span class="tag" data-astro-cid-z5xrqrku>kind/bug</span><span class="tag" data-astro-cid-z5xrqrku>area/kubectl</span><span class="tag" data-astro-cid-z5xrqrku>sig/cli</span><span class="tag" data-astro-cid-z5xrqrku>needs-triage</span><span class="tag" data-astro-cid-z5xrqrku>sig/scheduling</span><span class="tag" data-astro-cid-z5xrqrku>sig/node</span><span class="tag" data-astro-cid-z5xrqrku>wg/device-management</span><span class="tag" data-astro-cid-z5xrqrku>sig/apps</span><span class="tag" data-astro-cid-z5xrqrku>triage/accepted</span><span class="tag" data-astro-cid-z5xrqrku>pr</span><span class="tag" data-astro-cid-z5xrqrku>release-note</span><span class="tag" data-astro-cid-z5xrqrku>size/L</span><span class="tag" data-astro-cid-z5xrqrku>cncf-cla: yes</span><span class="tag" data-astro-cid-z5xrqrku>needs-ok-to-test</span><span class="tag" data-astro-cid-z5xrqrku>needs-priority</span><span class="tag" data-astro-cid-z5xrqrku>size/M</span><span class="tag" data-astro-cid-z5xrqrku>area/test</span><span class="tag" data-astro-cid-z5xrqrku>area/kubelet</span><span class="tag" data-astro-cid-z5xrqrku>sig/windows</span><span class="tag" data-astro-cid-z5xrqrku>sig/testing</span><span class="tag" data-astro-cid-z5xrqrku>size/XS</span><span class="tag" data-astro-cid-z5xrqrku>release-note-none</span><span class="tag" data-astro-cid-z5xrqrku>ok-to-test</span><span class="tag" data-astro-cid-z5xrqrku>sig/storage</span><span class="tag" data-astro-cid-z5xrqrku>size/XL</span><span class="tag" data-astro-cid-z5xrqrku>do-not-merge/cherry-pick-not-approved</span><span class="tag" data-astro-cid-z5xrqrku>size/S</span><span class="tag" data-astro-cid-z5xrqrku>kind/flake</span><span class="tag" data-astro-cid-z5xrqrku>kind/cleanup</span><span class="tag" data-astro-cid-z5xrqrku>size/XXL</span><span class="tag" data-astro-cid-z5xrqrku>kind/failing-test</span><span class="tag" data-astro-cid-z5xrqrku>sig/auth</span><span class="tag" data-astro-cid-z5xrqrku>area/build-release</span><span class="tag" data-astro-cid-z5xrqrku>co/kic-base</span><span class="tag" data-astro-cid-z5xrqrku>minikube</span><span class="tag" data-astro-cid-z5xrqrku>do-not-merge/work-in-progress</span><span class="tag" data-astro-cid-z5xrqrku>approved</span><span class="tag" data-astro-cid-z5xrqrku>website</span><span class="tag" data-astro-cid-z5xrqrku>area/cluster-autoscaler</span><span class="tag" data-astro-cid-z5xrqrku>area/provider/aws</span><span class="tag" data-astro-cid-z5xrqrku>autoscaler</span><span class="tag" data-astro-cid-z5xrqrku>area/vertical-pod-autoscaler</span><span class="tag" data-astro-cid-z5xrqrku>kind/documentation</span><span class="tag" data-astro-cid-z5xrqrku>lgtm</span><span class="tag" data-astro-cid-z5xrqrku>do-not-merge/hold</span><span class="tag" data-astro-cid-z5xrqrku>area/dependency</span><span class="tag" data-astro-cid-z5xrqrku>cloud-provider-aws</span><span class="tag" data-astro-cid-z5xrqrku>sig/contributor-experience</span><span class="tag" data-astro-cid-z5xrqrku>area/label_sync</span><span class="tag" data-astro-cid-z5xrqrku>test-infra</span><span class="tag" data-astro-cid-z5xrqrku>area/jobs</span><span class="tag" data-astro-cid-z5xrqrku>area/config</span><span class="tag" data-astro-cid-z5xrqrku>release</span><span class="tag" data-astro-cid-z5xrqrku>cloud-provider-vsphere</span><span class="tag" data-astro-cid-z5xrqrku>containerd</span><span class="tag" data-astro-cid-z5xrqrku>rust-extensions</span><span class="tag" data-astro-cid-z5xrqrku>accelerated-container-image</span><span class="tag" data-astro-cid-z5xrqrku>cncf</span><span class="tag" data-astro-cid-z5xrqrku>review/governance</span><span class="tag" data-astro-cid-z5xrqrku>needs-group</span><span class="tag" data-astro-cid-z5xrqrku>kind/review</span><span class="tag" data-astro-cid-z5xrqrku>toc</span> </div> </header> <div class="post-content" data-astro-cid-z5xrqrku> <h2 id="overview">Overview</h2>
+<p>This is an automated collection of upstream activity from github.</p>
+<h2 id="-high-priority-updates">🔥 High Priority Updates</h2>
+<h3 id="kuberneteskubernetes145121-kep-5040-remove-gitrepo-volume-driver-and-gitrepovolumedriver-feature-gate">kubernetes/kubernetes#145121: KEP-5040: Remove gitRepo volume driver and GitRepoVolumeDriver feature gate</h3>
+<p>KEP-5040:
+The gitRepo field and GitRepoVolumeSource type stay in the API. Pods that still set gitRepo get a warning that it is deprecated since v1.11 and non-functional in v1.39+.</p>
+<!--  Thanks for sending a pull request!  Here are some tips for you:
+
+1. If this is your first time, please read ...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145121)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/cloud-provider-vsphere: v1.38.0
+
+## What's Changed
+* fix release-helm-chart action by @zhanggbj in https://github.com/kubernetes/cloud-provider-vsphere/pull/1863
+* Enable security scan for release-1.37 by @chenlin07 in https://github.com/kubernetes/cloud-provider-vsphere/pull/1864
+* Update Dependabot config to track release-1.37 to release-1.34  by @chenlin07 in https://github.com/kubernetes/cloud-provider-vsphere/pull/1865
+* :seedling: (chore): Bump github.com/onsi/gomega from 1.42.1 to 1.43.0 in /test/e2e in the onsi group by...
+
+🔗 [Link](https://github.com/kubernetes/cloud-provider-vsphere/releases/tag/v1.38.0)
+
+**Metadata:**
+- Version: v1.38.0
+- Published: 2026-12-18
+- Prerelease: No
+
+### cncf/toc#2418: [Gov. Review]: OVN-Kubernetes
+
+### Project name
+
+OVN-Kubernetes
+
+### Project link
+
+https://github.com/ovn-kubernetes/ovn-kubernetes
+
+### Due diligence link
+
+N/A - opening before we submit our application for project incubation
+
+### Project contact information
+
+@tssurya (suryaseetharaman.9@gmail.com)
+@npinaeva (n.m.pinaeva@gmail.c...
+
+🔗 [Link](https://github.com/cncf/toc/issues/2418)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: 1
+- State: open
+
+## Updates
+
+### kubernetes/kubernetes#145142: kubectl set subject --serviceaccount=:NAME uses the current namespace instead of the RoleBinding's namespace
+
+### What happened?
+
+`kubectl set subject` accepts `--serviceaccount=:NAME` (empty namespace) for RoleBindings. kubectl then fills in the current namespace from the kubeconfig or `-n`, not the namespace of the RoleBinding being edited.
+
+When the RoleBinding comes from `-f`, its manifest sets a differ...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/issues/145142)
+
+**Metadata:**
+- Created: 2026-12-19
+- Comments: 1
+- State: open
+
+### kubernetes/kubernetes#145131: DRA scheduler: with DRAConsumableCapacity disabled, deleting one of two claims that share a device makes the device look free
+
+/kind bug
+/sig scheduling
+/sig node
+/wg device-management
+
+### What happened?
+
+The DRA scheduler plugin keeps the IDs of allocated devices in a set ([`allocateddevices.go` L92](https://github.com/kubernetes/kubernetes/blob/678b75cf6fab3733cd8268f76ae301302e74a1ba/pkg/scheduler/framework/plugins/dyna...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/issues/145131)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: 1
+- State: open
+
+### kubernetes/kubernetes#145127: Job controller: suspended Job gets stuck at FailureTarget/SuccessCriteriaMet ("startTime is required for finished job")
+
+### What happened?
+
+This is the separate issue discussed in https://github.com/kubernetes/kubernetes/issues/144544#issuecomment-7442367069, which I also mentioned in #144696.
+
+When a Job is suspended, the Job controller clears `status.startTime` (`MutableSchedulingDirectivesForSuspendedJobs`, enable...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/issues/145127)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: 3
+- State: open
+
+### kubernetes/kubernetes#145143: kubectl set subject: use the binding's namespace for :NAME
+
+#### What type of PR is this?
+
+/kind bug
+/sig cli
+
+#### What this PR does / why we need it:
+
+`kubectl set subject --serviceaccount=:NAME` filled the empty namespace with the current namespace from the kubeconfig or `-n`, not with the namespace of the RoleBinding being edited. When the RoleBinding ca...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145143)
+
+**Metadata:**
+- Created: 2026-12-19
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145141: ReplicaSet: make the scale-down pod ranking transitive
+
+#### What type of PR is this?
+
+/kind bug
+/sig apps
+
+#### What this PR does / why we need it:
+
+`ActivePodsWithRanks.Less` is not transitive when `Now` is set, and the ReplicaSet controller always sets it.
+
+Rules 6 (ready time) and 8 (creation time) treat two kinds of ties differently:
+
+- Different ti...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145141)
+
+**Metadata:**
+- Created: 2026-12-19
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145140: kubelet: use committed memory for Windows eviction ranking and reporting
+
+&#x3C;!--  Thanks for sending a pull request!  Here are some tips for you:
+
+1. If this is your first time, please read our contributor guidelines: https://git.k8s.io/community/contributors/guide/first-contribution.md#your-first-contribution and developer guide https://git.k8s.io/community/contributors/de...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145140)
+
+**Metadata:**
+- Created: 2026-12-19
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145139: e2e_node: restore uncore metrics coverage for requests larger than one cache group
+
+#### What type of PR is this?
+
+/kind bug
+/sig node
+
+#### What this PR does / why we need it:
+
+The CPU Manager metrics spec for a request larger than one uncore cache group skips even when the node has enough CPUs. Both images in [this N2 run](https://prow.k8s.io/view/gs/kubernetes-ci-logs/pr-logs/pu...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145139)
+
+**Metadata:**
+- Created: 2026-12-19
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145138: DRA scheduler: report binding failures while another device is pending
+
+#### What type of PR is this?
+
+/kind bug
+/sig scheduling
+/wg device-management
+
+#### What this PR does / why we need it:
+
+`isClaimReadyForBinding` returns as soon as one device of the claim has no status entry or a binding condition that is not true yet. A binding failure condition on a later device...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145138)
+
+**Metadata:**
+- Created: 2026-12-19
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145133: kubelet: reset container memory.high to max when request equals limit
+
+
+
+&#x3C;!--  Thanks for sending a pull request!  Here are some tips for you:
+
+1. If this is your first time, please read our contributor guidelines: https://git.k8s.io/community/contributors/guide/first-contribution.md#your-first-contribution and developer guide https://git.k8s.io/community/contributors/...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145133)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145132: DRA scheduler: keep shared device allocated until the last claim releases it
+
+#### What type of PR is this?
+
+/kind bug
+/sig scheduling
+/wg device-management
+
+#### What this PR does / why we need it:
+
+When multiple `ResourceClaim`s hold shares of the same device and `DRAConsumableCapacity` is disabled, `allocatedDevices` treats each share as a dedicated allocation of that devi...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145132)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145130: Requeue Pods with PVCs when their CSI driver disables capacity tracking
+
+#### What type of PR is this?
+
+/kind bug
+/sig scheduling
+/sig storage
+
+#### What this PR does / why we need it:
+
+For dynamic provisioning, VolumeBinding checks capacity using the provisioner named in the claim's StorageClass. The CSIDriver update hint only looked at inline CSI volumes. A Pod with ju...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145130)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145129: Requeue Pods when a node label change affects topology spread
+
+#### What type of PR is this?
+
+/kind bug
+/sig scheduling
+
+#### What this PR does / why we need it:
+
+A node can leave a Pod's selected pool without changing its zone label. If it was the only node in an empty zone, that zone can drop out of the skew calculation and the Pod can fit elsewhere.
+
+The nod...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145129)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145128: Requeue Pods when an anti-affinity match is lost for one topology key
+
+#### What type of PR is this?
+
+/kind bug
+/sig scheduling
+
+#### What this PR does / why we need it:
+
+Two nodes share a zone. An assigned Pod on node 1 matches both the zone and hostname anti-affinity terms of a pending Pod. When it loses the label for the zone term, node 2 becomes usable. The hint st...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145128)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145126: Automated cherry pick of #144696: Job: don't apply FailJob rules to Pods deleted by the Job controller
+
+Cherry pick of #144696 on release-1.38.
+
+#144696: Job: don't apply FailJob rules to Pods deleted by the Job controller
+
+For details on the cherry pick process, see the [cherry pick requests](https://git.k8s.io/community/contributors/devel/sig-release/cherry-picks.md) page.
+
+Without this fix, suspend...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145126)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145125: Automated cherry pick of #144696: Job: don't apply FailJob rules to Pods deleted by the Job controller
+
+Cherry pick of #144696 on release-1.37.
+
+#144696: Job: don't apply FailJob rules to Pods deleted by the Job controller
+
+For details on the cherry pick process, see the [cherry pick requests](https://git.k8s.io/community/contributors/devel/sig-release/cherry-picks.md) page.
+
+Without this fix, suspend...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145125)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145124: Automated cherry pick of #144696: Job: don't apply FailJob rules to Pods deleted by the Job controller
+
+Cherry pick of #144696 on release-1.36.
+
+#144696: Job: don't apply FailJob rules to Pods deleted by the Job controller
+
+For details on the cherry pick process, see the [cherry pick requests](https://git.k8s.io/community/contributors/devel/sig-release/cherry-picks.md) page.
+
+Without this fix, suspend...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145124)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145123: kubelet/dra: return early in UnprepareResources when no claims are cached
+
+#### What type of PR is this?
+
+/kind bug
+
+#### What this PR does / why we need it:
+
+Remove the dead fallback in kubelet's DRA `unprepareResourcesForPod` that derived claim names from `pod.Spec.ResourceClaims` and `pod.Status` when the claim info cache had no entries for the pod. Because `unprepareRe...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145123)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145122: test/integration/dra: pass initial taints to createNode
+
+&#x3C;!--  Thanks for sending a pull request!  Here are some tips for you:
+
+1. If this is your first time, please read our contributor guidelines: https://git.k8s.io/community/contributors/guide/first-contribution.md#your-first-contribution and developer guide https://git.k8s.io/community/contributors/...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145122)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145120: scheduler: return the popped pod object for a nominated pod group member
+
+#### What type of PR is this?
+
+/kind bug
+
+#### What this PR does / why we need it:
+
+With `DRAPreemption` enabled, `nominatedPodToInfo` returns an in-flight nominated pod with the object it was popped with. It skipped members of a popped pod group, because their nomination is not tracked in memory, s...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145120)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145119: Pair Workload PodGroupTemplates by name when dropping disabled fields
+
+#### What type of PR is this?
+
+/kind bug
+
+#### What this PR does / why we need it:
+
+`dropDisabledPodGroupTemplatesFields` took the old template by index. `podGroupTemplates` is a map keyed by name, so with `TopologyAwareWorkloadScheduling` or `DRAWorkloadResourceClaims` disabled, an update that only...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145119)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145116: Fix the Memory Manager pod-level resources e2e test on multi-NUMA nodes
+
+#### What type of PR is this?
+
+/kind failing-test
+/sig node
+/area test
+
+#### What this PR does / why we need it:
+
+The node e2e test "should admit multiple pods with pod-level resources and many non-guaranteed containers" of the Memory Manager fails on a node with 2 NUMA nodes. The full analysis is i...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145116)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145114: feat: pass context to token manager - part2
+
+#### What type of PR is this?
+
+/kind cleanup
+
+#### What this PR does / why we need it:
+
+This PR is the second part of the second round of replacing the appropriate context with `context.TODO()` or `context.Background()` or `klog.TODO()` in `./pkg/kubelet/`. 
+I break it down into multiple part...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145114)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/minikube#24301: Support partial re-runs in kicbase workflow
+
+## Status: based on code inspection, not yet reproduced
+
+**Verified by code inspection:** The current attempt’s URL cannot match a status URL written by `start` in a different attempt. For example, if `start` runs in attempt 1, it writes `/actions/runs/123/attempts/1`. A job in attempt 2 would get `...
+
+🔗 [Link](https://github.com/kubernetes/minikube/issues/24301)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: 0
+- State: open
+
+### kubernetes/minikube#24300: kicbase: Push to quay.io/minikube/build/kicbase
+
+Work in progress, switching kicbase repository and secrets to quay.io.
+
+Tested in https://github.com/nirs/minikube/pull/26
+Based on #24297 for testing.
+
+🔗 [Link](https://github.com/kubernetes/minikube/pull/24300)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: Yes
+
+### kubernetes/website#61487: RBAC docs do not say kubectl exec over WebSocket is authorized as get on pods/exec
+
+**This is a Bug Report**
+
+**Problem:**
+
+Since kubectl opens exec over WebSocket first (default since 1.30), the API server authorizes that request as verb `get` on `pods/exec`, not `create`. A Role that grants only `create` on `pods/exec` gets one 403 per exec; kubectl then falls back to SPDY, which...
+
+🔗 [Link](https://github.com/kubernetes/website/issues/61487)
+
+**Metadata:**
+- Created: 2026-12-19
+- Comments: 1
+- State: open
+
+### kubernetes/autoscaler#10922: [AWS] A node removed by scale-down counts as Unready while its instance is still terminating, so a scale-up of the same ASG in that window is doubled
+
+**Which component are you using?**:
+
+/area cluster-autoscaler
+/area provider/aws
+
+**What version of the component are you using?**:
+
+Component version: cluster-autoscaler v1.35.3 (Helm). The same logic is in the code of 1.36.2, 1.37.0 and `kubernetes-sigs/cluster-autoscaler` `main` (`pkg/clusterstat...
+
+🔗 [Link](https://github.com/kubernetes/autoscaler/issues/10922)
+
+**Metadata:**
+- Created: 2026-12-19
+- Comments: 1
+- State: open
+
+### kubernetes/autoscaler#10916: VPA: the recommender can record an eviction OOM again when its event watch restarts
+
+
+/kind bug
+/area vertical-pod-autoscaler
+
+**What happens**
+- With default API server settings, an eviction OOM can be delivered to the recommender again: once when the event arrives, and again when the recommender's event watch next restarts, as long as the event is still stored (one hour by default...
+
+🔗 [Link](https://github.com/kubernetes/autoscaler/issues/10916)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: 1
+- State: open
+
+### kubernetes/autoscaler#10915: VPA docs: sidecar-containers.md orders webhooks by webhook name, but the API server orders them by MutatingWebhookConfiguration name
+
+**Which component are you asking about?** Vertical Pod Autoscaler (documentation)
+
+**Page:** `vertical-pod-autoscaler/docs/sidecar-containers.md` at commit e3cf0c1 (17 Dec 2026): "Webhook Ordering Importance" (line 83), "Option 1: Webhook Ordering" (line 106 and the block at line 108) and "Example 1...
+
+🔗 [Link](https://github.com/kubernetes/autoscaler/issues/10915)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: 2
+- State: open
+
+### kubernetes/autoscaler#10920: dependabot(deps): bump golang.org/x/crypto from 0.61.0 to 0.62.0 in /cluster-autoscaler
+
+Bumps [golang.org/x/crypto](https://github.com/golang/crypto) from 0.61.0 to 0.62.0.
+<details>
+<summary>Commits</summary>
+<ul>
+<li><a href="https://github.com/golang/crypto/commit/e3d827ec689428c63f8691979ac3058a4b1a4cb9"><code>e3d827e</code></a> go.mod: update golang.org/x dependencies</li>
+<li><a ...
+
+🔗 [Link](https://github.com/kubernetes/autoscaler/pull/10920)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/autoscaler#10918: VPA: stop the eviction event informer on the pod informer's stop channel
+
+
+#### What type of PR is this?
+
+/kind cleanup
+
+#### What this PR does / why we need it:
+
+`NewPodListerAndOOMObserver` gets both `ctx` and `stopCh`. It stops the pod informer on `stopCh`, but the eviction event watch only on `ctx`. That was true on master, and it stays true after #10917, which moves ...
+
+🔗 [Link](https://github.com/kubernetes/autoscaler/pull/10918)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/autoscaler#10917: VPA: count each out-of-memory eviction only once
+
+
+#### What type of PR is this?
+
+/kind bug
+
+#### What this PR does / why we need it:
+
+The recommender watched eviction events with no resource version and started a new watch the same way whenever one ended. A watch with no resource version begins with an `Added` event for every stored event, and the...
+
+🔗 [Link](https://github.com/kubernetes/autoscaler/pull/10917)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/cloud-provider-aws#1561: Use the kOps latest-ci marker in e2e
+
+**What type of PR is this?**
+
+/kind cleanup
+
+**What this PR does / why we need it**:
+
+`hack/e2e/run.sh` passes `latest-ci-updown-green.txt` to kubetest2 as the kOps version marker. That file was a copy of `latest-ci.txt` made by the kOps updown Prow jobs after a successful cluster up/down. Those job...
+
+🔗 [Link](https://github.com/kubernetes/cloud-provider-aws/pull/1561)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/test-infra#38496: label_sync writeTemplate drops the file opened for a missing output path
+
+**What happened**:
+
+From reading [`label_sync/main.go`](https://github.com/kubernetes/test-infra/blob/master/label_sync/main.go) on `master`, function `writeTemplate`. I did not run `label_sync`.
+
+When the output path does not exist, `writeTemplate` calls `os.Create` and discards the `*os.File`. Tha...
+
+🔗 [Link](https://github.com/kubernetes/test-infra/issues/38496)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: 1
+- State: open
+
+### kubernetes/test-infra#38509: Update Linux SMB e2e Kubernetes version and node SKU
+
+### What this PR does / why we need it
+
+Update only the Linux SMB presubmits `pull-csi-driver-smb-e2e` and `pull-csi-driver-smb-external-e2e`:
+- `KUBERNETES_VERSION`: `v1.30.2` → `v1.35.2`, matching the existing Windows 2022 jobs.
+- `NODE_MACHINE_TYPE`: `Standard_D2s_v3` → `Standard_D2s_v5`.
+
+This i...
+
+🔗 [Link](https://github.com/kubernetes/test-infra/pull/38509)
+
+**Metadata:**
+- Created: 2026-12-19
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/test-infra#38495: kueue-addons: push images for release branches and tags
+
+Run `post-kueue-addons-push-images` for release branches and semver tags too, as `post-kueue-push-images` does, so that a kueue-addons release branch pushes its `release-X.Y` images and a release tag pushes its images and Helm charts to staging.
+
+Part of kubernetes-sigs/kueue#20918
+
+🤖 Generated wit...
+
+🔗 [Link](https://github.com/kubernetes/test-infra/pull/38495)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/cloud-provider-vsphere: vsphere-cpi-chart-1.38.0
+
+A Helm chart for vSphere Cloud Provider Interface Manager (CPI)
+
+🔗 [Link](https://github.com/kubernetes/cloud-provider-vsphere/releases/tag/vsphere-cpi-chart-1.38.0)
+
+**Metadata:**
+- Version: vsphere-cpi-chart-1.38.0
+- Published: 2026-12-18
+- Prerelease: No
+
+### kubernetes/cloud-provider-vsphere#1980: Update Dependabot branches for v1.38
+
+**What this PR does / why we need it**:
+
+Updates Dependabot to track the four supported CPI release branches,
+from release-1.38 through release-1.35. It adds release-1.38 and
+drops release-1.34.
+
+**Which issue this PR fixes**: None
+
+**Special notes for your reviewer**:
+
+The master branch update conf...
+
+🔗 [Link](https://github.com/kubernetes/cloud-provider-vsphere/pull/1980)
+
+**Metadata:**
+- Created: 2026-12-18
+- Comments: undefined
+- State: open
+- Draft: No
+
+### containerd/rust-extensions: shim-v0.13.0
+
+&#x3C;!-- Release notes generated using configuration in .github/release.yml at shim-v0.13.0 -->
+<h2 id="whats-changed">What’s Changed</h2>
+<h3 id="shim-crate">Shim crate</h3>
+<ul>
+<li>shim: read a console’s hangup as EOF by @mxpv in <a href="https://github.com/containerd/rust-extensions/commit/a3996bd800148553ae9440212fed5ce6dd33cab2">https://github.com/containerd/rust-extensions/commit/a3996bd800148553ae9440212fed5ce6dd33cab2</a></li>
+<li>shim: don’t kill the named pipe logger on a failed disconnect by @mxpv in <a href="https://github.com/containerd/rust-extensions/commit/1fb899993bb76505b675db5766c586e3d86d3dac">https://github.com/containerd/rust-extensions/commit/1fb899993bb76505b675db5766c586e3d86d3dac</a></li>
+<li>runc-shim: update resources with runc update by @mxpv in…</li>
+</ul>
+<p>🔗 <a href="https://github.com/containerd/rust-extensions/releases/tag/shim-v0.13.0">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Version: shim-v0.13.0</li>
+<li>Published: 2026-12-18</li>
+<li>Prerelease: No</li>
+</ul>
+<h3 id="containerdrust-extensions-runc-v050">containerd/rust-extensions: runc-v0.5.0</h3>
+<!-- Release notes generated using configuration in .github/release.yml at runc-v0.5.0 -->
+<h2 id="whats-changed-1">What’s Changed</h2>
+<h3 id="runc-crate">Runc crate</h3>
+<ul>
+<li>runc: parse the JSON that runc actually prints for state, list and events by @milantracy in <a href="https://github.com/containerd/rust-extensions/pull/517">https://github.com/containerd/rust-extensions/pull/517</a></li>
+<li>runc: accept null or missing hugetlb stats by @mxpv in <a href="https://github.com/containerd/rust-extensions/commit/ab8dc7e5f6641360c30000314259cc456e627ca3">https://github.com/containerd/rust-extensions/commit/ab8dc7e5f6641360c30000314259cc456e627ca3</a></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/containerd/rust-extensions/compare">https://github.com/containerd/rust-extensions/compare</a>…</p>
+<p>🔗 <a href="https://github.com/containerd/rust-extensions/releases/tag/runc-v0.5.0">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Version: runc-v0.5.0</li>
+<li>Published: 2026-12-18</li>
+<li>Prerelease: No</li>
+</ul>
+<h3 id="containerdrust-extensions-runc-shim-v030">containerd/rust-extensions: runc-shim-v0.3.0</h3>
+<!-- Release notes generated using configuration in .github/release.yml at runc-shim-v0.3.0 -->
+<h2 id="whats-changed-2">What’s Changed</h2>
+<h3 id="runc-shim-crate">Runc shim crate</h3>
+<ul>
+<li>runc-shim: update resources with runc update by @mxpv in <a href="https://github.com/containerd/rust-extensions/pull/508">https://github.com/containerd/rust-extensions/pull/508</a></li>
+<li>runc-shim: don’t return from Wait while the task is paused by @milantracy in <a href="https://github.com/containerd/rust-extensions/pull/514">https://github.com/containerd/rust-extensions/pull/514</a></li>
+<li>runc-shim: publish TaskOOM on cgroup v2 hosts by @milantracy in <a href="https://github.com/containerd/rust-extensions/pull/">https://github.com/containerd/rust-extensions/pull/</a>…</li>
+</ul>
+<p>🔗 <a href="https://github.com/containerd/rust-extensions/releases/tag/runc-shim-v0.3.0">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Version: runc-shim-v0.3.0</li>
+<li>Published: 2026-12-18</li>
+<li>Prerelease: No</li>
+</ul>
+<h3 id="containerdaccelerated-container-image-development-build">containerd/accelerated-container-image: Development Build</h3>
+<h2 id="builds">Builds</h2>
+<ul>
+<li><strong>deps</strong>: bump github.com/klauspost/compress in /ci/e2e <a href="https://github.com/containerd/accelerated-container-image/pull/424">#424</a> (<a href="https://github.com/containerd/accelerated-container-image/commit/e5f6f509113c73898ce283e6c75bd09338d6ba3f">dependabot[bot]</a>)</li>
+</ul>
+<p>🔗 <a href="https://github.com/containerd/accelerated-container-image/releases/tag/latest">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Version: latest</li>
+<li>Published: 2026-12-18</li>
+<li>Prerelease: Yes</li>
+</ul>
+<hr>
+<p><em>This content was automatically collected on 2026-12-19 03:49:52</em></p> </div> <footer class="post-footer" data-astro-cid-z5xrqrku> <nav class="post-nav" data-astro-cid-z5xrqrku> <a href="/en/posts" class="back-link" data-astro-cid-z5xrqrku>← Back to Posts</a> </nav> </footer> </article>  </main> <footer data-astro-cid-sz7xmlte> <div class="footer-content" data-astro-cid-sz7xmlte> <p class="copyright" data-astro-cid-sz7xmlte> © 2026 Upstream Lens. All rights reserved. </p> <p class="disclaimer-note" data-astro-cid-sz7xmlte> This site is not affiliated with any specific foundation, organization, or project. </p> <nav class="footer-nav" data-astro-cid-sz7xmlte> <a href="/en/disclaimer" data-astro-cid-sz7xmlte>Disclaimer</a> <span class="separator" data-astro-cid-sz7xmlte>•</span> <a href="/en/author" data-astro-cid-sz7xmlte>Author</a> <span class="separator" data-astro-cid-sz7xmlte>•</span> <a href="https://github.com/kkomazaw/upstreamlens.io" target="_blank" rel="noopener noreferrer" data-astro-cid-sz7xmlte>GitHub</a> </nav> </div> </footer>  </div> </body></html> 

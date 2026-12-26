@@ -1,0 +1,475 @@
+<!DOCTYPE html><html lang="ja"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="CNCF upstream activity from github"><title>Upstream Github - 2026-12-26 | Upstream Lens</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"><style>.post[data-astro-cid-egg7nqdx]{max-width:100%}.post-header[data-astro-cid-egg7nqdx]{margin-bottom:3rem;padding-bottom:2rem;border-bottom:2px solid var(--border-color)}.post-header[data-astro-cid-egg7nqdx] h1[data-astro-cid-egg7nqdx]{margin:0 0 1rem}.post-meta[data-astro-cid-egg7nqdx]{display:flex;gap:1rem;align-items:center;font-size:.875rem;color:var(--text-secondary);margin-bottom:1rem}.category[data-astro-cid-egg7nqdx]{background-color:var(--code-bg);padding:.25rem .75rem;border-radius:3px;font-weight:600;color:var(--text-color)}.tags[data-astro-cid-egg7nqdx]{display:flex;flex-wrap:wrap;gap:.5rem}.tag[data-astro-cid-egg7nqdx]{background-color:var(--border-color);color:var(--text-color);padding:.25rem .75rem;border-radius:3px;font-size:.875rem}.post-content[data-astro-cid-egg7nqdx]{margin:3rem 0;line-height:1.8}.post-content[data-astro-cid-egg7nqdx] h2{margin-top:3rem}.post-content[data-astro-cid-egg7nqdx] h3{margin-top:2rem}.post-content[data-astro-cid-egg7nqdx] img{max-width:100%;height:auto;border-radius:4px;margin:2rem 0}.post-content[data-astro-cid-egg7nqdx] blockquote{border-left:4px solid var(--accent-color);padding-left:1.5rem;margin:2rem 0;color:var(--text-secondary);font-style:italic}.post-footer[data-astro-cid-egg7nqdx]{margin-top:4rem;padding-top:2rem;border-top:1px solid var(--border-color)}.post-nav[data-astro-cid-egg7nqdx]{text-align:center}.back-link[data-astro-cid-egg7nqdx]{color:var(--link-color);text-decoration:none;font-weight:600}.back-link[data-astro-cid-egg7nqdx]:hover{color:var(--link-hover);text-decoration:underline}@media(max-width:768px){.post-header[data-astro-cid-egg7nqdx]{margin-bottom:2rem;padding-bottom:1.5rem}.post-header[data-astro-cid-egg7nqdx] h1[data-astro-cid-egg7nqdx]{font-size:1.75rem;line-height:1.3}.post-meta[data-astro-cid-egg7nqdx]{flex-direction:column;align-items:flex-start;gap:.5rem}.post-content[data-astro-cid-egg7nqdx]{margin:2rem 0}.post-content[data-astro-cid-egg7nqdx] h2{margin-top:2rem}.post-content[data-astro-cid-egg7nqdx] h3{margin-top:1.5rem}.post-content[data-astro-cid-egg7nqdx] blockquote{padding-left:1rem;margin:1.5rem 0;font-size:.95rem}.post-content[data-astro-cid-egg7nqdx] pre{margin:1.5rem -1.25rem;border-radius:0;font-size:.875rem}.post-footer[data-astro-cid-egg7nqdx]{margin-top:3rem}.tags[data-astro-cid-egg7nqdx]{gap:.375rem}.tag[data-astro-cid-egg7nqdx]{font-size:.8125rem;padding:.2rem .625rem}}@media(max-width:480px){.post-header[data-astro-cid-egg7nqdx] h1[data-astro-cid-egg7nqdx]{font-size:1.5rem}.post-content[data-astro-cid-egg7nqdx] pre{font-size:.8125rem}}
+</style>
+<link rel="stylesheet" href="/_astro/about.Mt-9HUYb.css"></head> <body> <div class="container"> <header data-astro-cid-3ef6ksr2> <div class="header-top" data-astro-cid-3ef6ksr2> <div class="header-content" data-astro-cid-3ef6ksr2> <div class="site-title" data-astro-cid-3ef6ksr2> <a href="/" data-astro-cid-3ef6ksr2>Upstream Lens</a> </div> <p class="tagline" data-astro-cid-3ef6ksr2>Seeing decisions before code is written</p> </div> <div class="language-switcher" data-astro-cid-a2mxz4y6> <a href="/posts/2026/2026-12-26-upstream-github/" class="lang-link active" aria-current="page" data-astro-cid-a2mxz4y6> 日本語 </a><a href="/en/posts/2026/2026-12-26-upstream-github/" class="lang-link" data-astro-cid-a2mxz4y6> English </a> </div>  </div> <nav data-astro-cid-pux6a34n> <button class="mobile-menu-toggle" aria-label="メニュー" id="mobile-menu-toggle" data-astro-cid-pux6a34n> <span class="hamburger" data-astro-cid-pux6a34n></span> </button> <ul id="nav-menu" data-astro-cid-pux6a34n> <li data-astro-cid-pux6a34n> <a href="/" class="nav-link" data-astro-cid-pux6a34n> Home </a> </li><li data-astro-cid-pux6a34n> <a href="/philosophy" class="nav-link" data-astro-cid-pux6a34n> Philosophy </a> </li><li data-astro-cid-pux6a34n> <a href="/posts" class="nav-link active" aria-current="page" data-astro-cid-pux6a34n> Posts </a> </li><li data-astro-cid-pux6a34n> <a href="/stories" class="nav-link" data-astro-cid-pux6a34n> Stories </a> </li><li data-astro-cid-pux6a34n> <a href="/about" class="nav-link" data-astro-cid-pux6a34n> About </a> </li> </ul> </nav> <script type="module">const e=document.getElementById("mobile-menu-toggle"),n=document.getElementById("nav-menu");e&&n&&(e.addEventListener("click",()=>{const t=n.classList.toggle("open");e.classList.toggle("open"),e.setAttribute("aria-expanded",t.toString())}),n.querySelectorAll("a").forEach(t=>{t.addEventListener("click",()=>{n.classList.remove("open"),e.classList.remove("open"),e.setAttribute("aria-expanded","false")})}),document.addEventListener("click",t=>{!e.contains(t.target)&&!n.contains(t.target)&&(n.classList.remove("open"),e.classList.remove("open"),e.setAttribute("aria-expanded","false"))}));</script>  </header>  <main>  <article class="post" data-astro-cid-egg7nqdx> <header class="post-header" data-astro-cid-egg7nqdx> <h1 data-astro-cid-egg7nqdx>Upstream Github - 2026-12-26</h1> <div class="post-meta" data-astro-cid-egg7nqdx> <time datetime="2026-12-26T00:00:00.000Z" data-astro-cid-egg7nqdx> 2026年12月26日 </time> <span class="category" data-astro-cid-egg7nqdx>Notes</span> </div> <div class="tags" data-astro-cid-egg7nqdx> <span class="tag" data-astro-cid-egg7nqdx>upstream</span><span class="tag" data-astro-cid-egg7nqdx>CNCF</span><span class="tag" data-astro-cid-egg7nqdx>kubernetes</span><span class="tag" data-astro-cid-egg7nqdx>issue</span><span class="tag" data-astro-cid-egg7nqdx>kind/bug</span><span class="tag" data-astro-cid-egg7nqdx>sig/api-machinery</span><span class="tag" data-astro-cid-egg7nqdx>needs-triage</span><span class="tag" data-astro-cid-egg7nqdx>sig/node</span><span class="tag" data-astro-cid-egg7nqdx>kind/flake</span><span class="tag" data-astro-cid-egg7nqdx>sig/apps</span><span class="tag" data-astro-cid-egg7nqdx>wg/device-management</span><span class="tag" data-astro-cid-egg7nqdx>pr</span><span class="tag" data-astro-cid-egg7nqdx>area/kubectl</span><span class="tag" data-astro-cid-egg7nqdx>size/L</span><span class="tag" data-astro-cid-egg7nqdx>sig/cli</span><span class="tag" data-astro-cid-egg7nqdx>cncf-cla: yes</span><span class="tag" data-astro-cid-egg7nqdx>needs-ok-to-test</span><span class="tag" data-astro-cid-egg7nqdx>do-not-merge/release-note-label-needed</span><span class="tag" data-astro-cid-egg7nqdx>needs-priority</span><span class="tag" data-astro-cid-egg7nqdx>do-not-merge/needs-kind</span><span class="tag" data-astro-cid-egg7nqdx>area/kubelet</span><span class="tag" data-astro-cid-egg7nqdx>release-note</span><span class="tag" data-astro-cid-egg7nqdx>size/M</span><span class="tag" data-astro-cid-egg7nqdx>sig/architecture</span><span class="tag" data-astro-cid-egg7nqdx>kind/regression</span><span class="tag" data-astro-cid-egg7nqdx>sig/scheduling</span><span class="tag" data-astro-cid-egg7nqdx>release-note-none</span><span class="tag" data-astro-cid-egg7nqdx>area/test</span><span class="tag" data-astro-cid-egg7nqdx>sig/instrumentation</span><span class="tag" data-astro-cid-egg7nqdx>sig/testing</span><span class="tag" data-astro-cid-egg7nqdx>size/S</span><span class="tag" data-astro-cid-egg7nqdx>do-not-merge/cherry-pick-not-approved</span><span class="tag" data-astro-cid-egg7nqdx>sig/auth</span><span class="tag" data-astro-cid-egg7nqdx>sig/storage</span><span class="tag" data-astro-cid-egg7nqdx>kind/cleanup</span><span class="tag" data-astro-cid-egg7nqdx>sig/autoscaling</span><span class="tag" data-astro-cid-egg7nqdx>area/e2e-test-framework</span><span class="tag" data-astro-cid-egg7nqdx>area/cluster-autoscaler</span><span class="tag" data-astro-cid-egg7nqdx>cncf-cla: no</span><span class="tag" data-astro-cid-egg7nqdx>size/XS</span><span class="tag" data-astro-cid-egg7nqdx>autoscaler</span><span class="tag" data-astro-cid-egg7nqdx>ok-to-test</span><span class="tag" data-astro-cid-egg7nqdx>area/dependency</span><span class="tag" data-astro-cid-egg7nqdx>area/provider/azure</span><span class="tag" data-astro-cid-egg7nqdx>area/provider/digitalocean</span><span class="tag" data-astro-cid-egg7nqdx>area/provider/gce</span><span class="tag" data-astro-cid-egg7nqdx>area/provider/oci</span><span class="tag" data-astro-cid-egg7nqdx>area/provider/huaweicloud</span><span class="tag" data-astro-cid-egg7nqdx>language/ja</span><span class="tag" data-astro-cid-egg7nqdx>website</span><span class="tag" data-astro-cid-egg7nqdx>containerd</span><span class="tag" data-astro-cid-egg7nqdx>release</span><span class="tag" data-astro-cid-egg7nqdx>overlaybd</span> </div> </header> <div class="post-content" data-astro-cid-egg7nqdx> <h2 id="overview">Overview</h2>
+<p>This is an automated collection of upstream activity from github.</p>
+<h2 id="updates">Updates</h2>
+<h3 id="kuberneteskubernetes145377-apiserver-upgradeaware-logs-error-error-proxying-data-from-client-to-backend-on-routine-client-disconnects-eof-reset-websocket-1006">kubernetes/kubernetes#145377: apiserver upgradeaware logs ERROR “Error proxying data from client to backend” on routine client disconnects (EOF, reset, websocket 1006)</h3>
+<h3 id="what-happened">What happened?</h3>
+<p>When a kubectl exec/attach/port-forward/logs-style upgraded connection ends abnormally, the apiserver logs at ERROR from <code>staging/src/k8s.io/apimachinery/pkg/util/proxy/upgradeaware.go</code> (client-to-backend copy; only “use of closed network connection” is filtered):</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>"Error pro...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/issues/145377)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-26</span></span>
+<span class="line"><span>- Comments: 1</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#145376: kubelet logs ERROR "Partial failure issuing cadvisor.ContainerInfoV2" (RecentStats: unable to find data in memory cache) for newly started pods</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### What happened?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>kubelet logs at ERROR for a case its own comment calls best-effort:</span></span>
+<span class="line"><span></span></span></code></pre>
+<p>“Partial failure issuing cadvisor.ContainerInfoV2” err=“partial failures: [“/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod<uid>.slice”: RecentStats: unable to find data in memory cache]”
+`…</uid></p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/issues/145376">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-26</li>
+<li>Comments: 2</li>
+<li>State: open</li>
+</ul>
+<h3 id="kuberneteskubernetes145375-kubelet-logs-could-not-determine-if-subpath-exists-for-non-root-pods-subpath-mounting-a-projected-file-fsprotected_symlinks">kubernetes/kubernetes#145375: kubelet logs “Could not determine if subPath exists” for non-root pods subPath-mounting a projected file (fs.protected_symlinks)</h3>
+<h3 id="what-happened-1">What happened?</h3>
+<p>For any pod that runs as a non-root user and subPath-mounts a file from a projected volume, kubelet logs this on every container start, with no error attached:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>"Could not determine if subPath exists, will not attempt to change its permissions" path=".../volumes/kubernetes.io...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/issues/145375)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-26</span></span>
+<span class="line"><span>- Comments: 2</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#145364: [Flaking Test] [sig-apps] k8s.io/kubernetes/test/integration/controllermanager: goroutine leak from TestLeaderElectionReleaseOnCancel</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### Which jobs are flaking?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>`pull-kubernetes-integration`, in 4 of 411 runs of this package from 2026-12-17 to 2026-12-25:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>- https://prow.k8s.io/view/gs/kubernetes-ci-logs/pr-logs/pull/145356/pull-kubernetes-integration/2136395030472953856</span></span>
+<span class="line"><span>- https://prow.k8s.io/view/gs/kubernetes-ci-logs/pr-logs/p...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/issues/145364)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-25</span></span>
+<span class="line"><span>- Comments: 1</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#145358: resourceclaim controller: PodGroup and its pods don't recover when a generated ResourceClaim is deleted</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### What happened?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>I deleted a ResourceClaim that was generated for a PodGroup. The controller created a new one, but the PodGroup and its pods didn't recover:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>1. **The existing pods stay Pending.** Their status still has the name of the deleted claim, also after the new one exists, so they can't ...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/issues/145358)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-25</span></span>
+<span class="line"><span>- Comments: 1</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#145378: kubectl set env: count removals and validate before patching</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Fixes a defect in `EnvOptions.RunEnv` (`staging/src/k8s.io/kubectl/pkg/cmd/set/set_env.go`).</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>What was wrong: the "at least one environment variable must be provided" check ran inside the patch loop, after the first `Patch` call, and only considered `env` and `o.envArgs`. A removal-only invocation u...</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145378)</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>**Metadata:**</span></span>
+<span class="line"><span>- Created: 2026-12-26</span></span>
+<span class="line"><span>- Comments: undefined</span></span>
+<span class="line"><span>- State: open</span></span>
+<span class="line"><span>- Draft: No</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>### kubernetes/kubernetes#145374: kubelet: hide --manifest-url-header values in flag log and /flagz</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What type of PR is this?</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>/kind bug</span></span>
+<span class="line"><span>/sig node</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>#### What this PR does / why we need it:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>The kubelet shows the value of `--manifest-url-header` in plain text in the flags it logs at startup with `-v=1` or higher, and in `/flagz`. The value can be a credential, such as a bearer token:</span></span>
+<span class="line"><span></span></span></code></pre>
+<p>$ kub…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145374">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-26</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145373-kubelet-restart-containers-after-the-runtimeclass-was-deleted">kubernetes/kubernetes#145373: kubelet: restart containers after the RuntimeClass was deleted</h3>
+<h4 id="what-type-of-pr-is-this">What type of PR is this?</h4>
+<p>/kind bug
+/kind regression
+/sig node</p>
+<h4 id="what-this-pr-does--why-we-need-it">What this PR does / why we need it:</h4>
+<p>If you delete a RuntimeClass while a pod still uses it, the kubelet can’t restart the pod’s containers anymore, even though the sandbox is still running. This broke in v1.30 with #123909.</p>
+<p>…</p>
+<p>🔗 <a href="https://github.com/kubernetes/kubernetes/pull/145373">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-26</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteskubernetes145372-scheduler-fix-podgrouppostfilter-error-backoff-accounting">kubernetes/kubernetes#145372: scheduler: fix PodGroupPostFilter error backoff accounting</h3>
+<!--  Thanks for sending a pull request!  Here are some tips for you:
+
+1. If this is your first time, please read our contributor guidelines: https://git.k8s.io/community/contributors/guide/first-contribution.md#your-first-contribution and developer guide https://git.k8s.io/community/contributors/de...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145372)
+
+**Metadata:**
+- Created: 2026-12-25
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145370: test/integration/metrics: wait for the KCM metric in the native histogram test
+
+#### What type of PR is this?
+
+/kind flake
+/sig instrumentation
+
+#### What this PR does / why we need it:
+
+`TestControllerManagerNativeHistogramMetrics` scrapes the kube-controller-manager once, as soon as `/healthz` is ok. The cronjob controller registers its metric when it is built, and that can h...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145370)
+
+**Metadata:**
+- Created: 2026-12-25
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145369: test/integration/controllermanager: wait long enough for the write gate
+
+#### What type of PR is this?
+
+/kind flake
+/sig apps
+
+#### What this PR does / why we need it:
+
+`TestKubeControllerManagerLeaderElectionRecovery` blocks the lease renewals and waits until the renew time is 1.9s old. By then the write gate should be closed, so a new namespace must not get its default...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145369)
+
+**Metadata:**
+- Created: 2026-12-25
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145368: Automated cherry pick of #143378: DRA: avoid panic when a ResourceSlice device list changes during taint processing
+
+Cherry pick of #143378 on release-1.37.
+
+#143378: DRA: avoid panic when a ResourceSlice device list changes during taint processing
+
+DRADeviceTaintRules is GA and on by default in 1.37, so kube-scheduler runs this tracker path with default feature gates.
+
+The first two commits are the upstream commi...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145368)
+
+**Metadata:**
+- Created: 2026-12-25
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145367: test/integration/controllermanager: wait for the controllers before stopping the KCM
+
+#### What type of PR is this?
+
+/kind flake
+/sig apps
+
+#### What this PR does / why we need it:
+
+`TestLeaderElectionReleaseOnCancel` stops the kube-controller-manager as soon as the lease has a holder, which can be while the controllers are still being built. If the ClusterTrustBundle discovery reque...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145367)
+
+**Metadata:**
+- Created: 2026-12-25
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145366: noderestriction: reject pod metadata changes via pods/status
+
+## Summary
+Prevents a node from modifying pod metadata fields (`annotations`, `finalizers`, `managedFields`, and `resourceVersion`) through the `pods/status` subresource in `admitPodStatus` (`plugin/pkg/admission/noderestriction/admission.go`).
+
+## Changes
+- Rejects changes to `Annotations`, `Finali...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145366)
+
+**Metadata:**
+- Created: 2026-12-25
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145365: Automated cherry pick of #143450: DRA scheduler: keep allocation from PreBind when unreserving
+
+Cherry pick of #143450 on release-1.37.
+
+#143450: DRA scheduler: keep allocation from PreBind when unreserving
+
+The regression comes from #139418, which is in release-1.37. The fixed paths run with default feature gates on 1.37 (DynamicResourceAllocation GA, DRADeviceBindingConditions beta, DRAExten...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145365)
+
+**Metadata:**
+- Created: 2026-12-25
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145363: Skip project setup when quota ID already matches
+
+#### What type of PR is this?
+
+/kind bug
+/sig storage
+/sig node
+
+#### What this PR does / why we need it:
+
+This affects pods with `hostUsers: false` and a regular file in an `emptyDir` volume, when `LocalStorageCapacityIsolationFSQuotaMonitoring` is enabled, the volume is on ext4 and xfsprogs is old...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145363)
+
+**Metadata:**
+- Created: 2026-12-25
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145361: DRA: cache patched ResourceSlices in the tracker
+
+#### What type of PR is this?
+
+/kind cleanup
+
+#### What this PR does / why we need it:
+
+When device taint rules are enabled, `ListPatchedResourceSlices` rebuilt the typed list of patched ResourceSlices on every call. The tracker now caches that list. A successful store write or deletion invalidates ...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145361)
+
+**Metadata:**
+- Created: 2026-12-25
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145360: kubectl port-forward: reject port specs with more than one colon
+
+#### What type of PR is this?
+
+/kind bug
+/sig cli
+/area kubectl
+
+#### What this PR does / why we need it:
+
+`splitPort` in `staging/src/k8s.io/kubectl/pkg/cmd/portforward/portforward.go` previously only checked `len(parts) == 2` and returned `parts[0], parts[0]` for any other segment count. As a resu...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145360)
+
+**Metadata:**
+- Created: 2026-12-25
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145359: resourceclaim: recover when a generated ResourceClaim of a PodGroup is deleted
+
+#### What type of PR is this?
+
+/kind bug
+/sig node
+/wg device-management
+
+#### What this PR does / why we need it:
+
+When a ResourceClaim that was generated for a PodGroup gets deleted, the controller creates a new one, but the PodGroup and its pods don't recover:
+
+1. **Existing pods stay Pending.** ...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145359)
+
+**Metadata:**
+- Created: 2026-12-25
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145357: podautoscaler: let percent policies scale up from zero
+
+#### What type of PR is this?
+
+/kind bug
+/sig autoscaling
+
+#### What this PR does / why we need it:
+
+A `Percent` scale up policy computes its limit from the replica count at the start of the period. With `minReplicas: 0` that count can be zero, and the limit is then zero too. An HPA with only `Perce...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145357)
+
+**Metadata:**
+- Created: 2026-12-25
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145356: test/e2e: fix a data race on the output of a canceled exec
+
+#### What type of PR is this?
+
+/kind bug
+/sig testing
+
+#### What this PR does / why we need it:
+
+`e2epod.Exec` collects the output of the command in two `bytes.Buffer`. When the context ends, for example because the spec timed out, the executor returns at once and its goroutines may still be writing...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145356)
+
+**Metadata:**
+- Created: 2026-12-25
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/kubernetes#145355: kubectl config set-cluster: keep insecure-skip-tls-verify unless the flag is given
+
+#### What type of PR is this?
+
+/kind bug
+/sig cli
+
+#### What this PR does / why we need it:
+
+`kubectl config set-cluster` resets `insecure-skip-tls-verify` to false on an existing cluster even when that flag isn't passed. For example, `set-cluster e2e --server=https://5.6.7.8` on a cluster with `ins...
+
+🔗 [Link](https://github.com/kubernetes/kubernetes/pull/145355)
+
+**Metadata:**
+- Created: 2026-12-25
+- Comments: undefined
+- State: open
+- Draft: No
+
+### kubernetes/autoscaler#10946: Fix typo in brightbox linkheader
+
+/kind cleanupFix seperate -> separate in a comment.```release-noteNONE```
+
+&#x3C;!-- This is an auto-generated comment: release notes by coderabbit.ai -->
+<!-- coderabbit-ai-generated:v1 -->
+<h2 id="summary-by-coderabbit">Summary by CodeRabbit</h2>
+<ul>
+<li><strong>Documentation</strong>
+<ul>
+<li>Corrected a spelling error in a technical comment. No user-fac…</li>
+</ul>
+</li>
+</ul>
+<p>🔗 <a href="https://github.com/kubernetes/autoscaler/pull/10946">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-26</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kubernetesautoscaler10945-dependabotdeps-bump-sigsk8siocloud-provider-azure-from-1376-to-1377-in-cluster-autoscaler">kubernetes/autoscaler#10945: dependabot(deps): bump sigs.k8s.io/cloud-provider-azure from 1.37.6 to 1.37.7 in /cluster-autoscaler</h3>
+<p>Bumps <a href="https://github.com/kubernetes-sigs/cloud-provider-azure">sigs.k8s.io/cloud-provider-azure</a> from 1.37.6 to 1.37.7.</p>
+<details>
+<summary>Release notes</summary>
+<p><em>Sourced from <a href="https://github.com/kubernetes-sigs/cloud-provider-azure/releases">sigs.k8s.io/cloud-provider-azure's releas...
+</a></em></p><p><em><a href="https://github.com/kubernetes-sigs/cloud-provider-azure/releases">🔗 </a><a href="https://github.com/kubernetes/autoscaler/pull/10945">Link</a></em></p><em>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-25</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kubernetesautoscaler10944-cluster-autoscaler-fix-huaweicloud-scale-from-zero-template-missing-ephemeral-storage">kubernetes/autoscaler#10944: cluster-autoscaler: fix huaweicloud scale-from-zero template missing ephemeral-storage</h3>
+<p><strong>Problem</strong></p>
+<p>On huaweicloud/OTC, a cluster-autoscaler node group with min=0 can never scale up from zero for a pod that requests <code>ephemeral-storage</code>. The simulated scale-from-zero template node never sets <code>ResourceEphemeralStorage</code> in <code>node.Status.Capacity</code> at all (not even to zero - the key is simp…</p>
+<p>🔗 <a href="https://github.com/kubernetes/autoscaler/pull/10944">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-25</li>
+<li>Comments: undefined</li>
+<li>State: open</li>
+<li>Draft: No</li>
+</ul>
+<h3 id="kuberneteswebsite62763-ja-translate-docsreferencenodenode-labelsmd-into-japanese">kubernetes/website#62763: [ja] Translate docs/reference/node/node-labels.md into Japanese</h3>
+<p><strong>This is a Feature Request</strong></p>
+<p><strong>What would you like to be added</strong></p>
+<p>Translate <code>docs/reference/node/node-labels.md</code> into Japanese</p>
+<p><strong>Why is this needed</strong></p>
+<p>There is no Japanese translation for this page</p>
+<p><strong>Comments</strong></p>
+<ul>
+<li>File to translate:
+<ul>
+<li><a href="https://github.com/kubernetes/website/blob/main/content/e">https://github.com/kubernetes/website/blob/main/content/e</a>…</li>
+</ul>
+</li>
+</ul>
+<p>🔗 <a href="https://github.com/kubernetes/website/issues/62763">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-26</li>
+<li>Comments: 2</li>
+<li>State: open</li>
+</ul>
+<h3 id="kuberneteswebsite62526-statefulset-basics-nginx-slim-images-are-amd64-only-and-can-fail-on-arm64-with-exec-format-error">kubernetes/website#62526: StatefulSet Basics: nginx-slim images are amd64 only and can fail on arm64 with “exec format error”</h3>
+<p><strong>This is a Bug Report</strong></p>
+<p><strong>Problem:</strong>
+The StatefulSet Basics tutorial uses <code>registry.k8s.io/nginx-slim:0.21</code> (in <code>web.yaml</code>) and <code>registry.k8s.io/nginx-slim:0.24</code> (in the update steps). The image configuration of both tags says <code>linux/amd64</code>, and neither tag is a multi-platform index.</p>
+<p>On an arm64 …</p>
+<p>🔗 <a href="https://github.com/kubernetes/website/issues/62526">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Created: 2026-12-25</li>
+<li>Comments: 1</li>
+<li>State: open</li>
+</ul>
+<h3 id="containerdoverlaybd-development-build">containerd/overlaybd: Development Build</h3>
+<h2 id="commits">Commits</h2>
+<ul>
+<li>c2365b7: Update maintainer list (#496) (Yifan Yuan) <a href="https://github.com/containerd/overlaybd/pull/496">#496</a></li>
+</ul>
+<p>🔗 <a href="https://github.com/containerd/overlaybd/releases/tag/latest">Link</a></p>
+<p><strong>Metadata:</strong></p>
+<ul>
+<li>Version: latest</li>
+<li>Published: 2026-12-25</li>
+<li>Prerelease: Yes</li>
+</ul>
+<hr>
+<p><em>This content was automatically collected on 2026-12-26 04:33:10</em></p></em></details> </div> <footer class="post-footer" data-astro-cid-egg7nqdx> <nav class="post-nav" data-astro-cid-egg7nqdx> <a href="/posts" class="back-link" data-astro-cid-egg7nqdx>← 記事一覧に戻る</a> </nav> </footer> </article>  </main> <footer data-astro-cid-sz7xmlte> <div class="footer-content" data-astro-cid-sz7xmlte> <p class="copyright" data-astro-cid-sz7xmlte> © 2026 Upstream Lens. All rights reserved. </p> <p class="disclaimer-note" data-astro-cid-sz7xmlte> This site is not affiliated with any specific foundation, organization, or project. </p> <nav class="footer-nav" data-astro-cid-sz7xmlte> <a href="/disclaimer" data-astro-cid-sz7xmlte>Disclaimer</a> <span class="separator" data-astro-cid-sz7xmlte>•</span> <a href="/author" data-astro-cid-sz7xmlte>Author</a> <span class="separator" data-astro-cid-sz7xmlte>•</span> <a href="https://github.com/kkomazaw/upstreamlens.io" target="_blank" rel="noopener noreferrer" data-astro-cid-sz7xmlte>GitHub</a> </nav> </div> </footer>  </div> </body></html> 
